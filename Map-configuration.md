@@ -8,15 +8,25 @@ Discussed here:
 You can customize the look and feel of your map, here are the current options:
 
 `processing: 'rails_model', //or 'json'
+
 model_scope : null,
+
 marker_picture : "",
+
 marker_width : 22,          //won't have any effect unless you use your own picture
+
 marker_length : 32,         //won't have any effect unless you use your own picture
+
 map_center_latitude : 0,
+
 map_center_longitude : 0,
+
 map_zoom : 1,
+
 do_clustering: true,
+
 clusterer_gridSize: 50,
+
 clusterer_maxZoom: 10`
 
 

@@ -4,7 +4,6 @@ Discussed here:
 
 2. Infowindow
 
-# Map Configuration
 ## List of Options
 You can customize the look and feel of your map, here are the current options:
 

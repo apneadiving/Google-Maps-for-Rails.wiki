@@ -20,13 +20,19 @@ The following default config will be assumed:
 All or part of these default behaviours can be customized with the following arguments:
 
 * `:lat_column` : string
+
 * `:lng_column` : string
+
 * `:process_geocoding` : true/false 
 
 These are only used if `process_geocoding` is true:
+
 * `:check_process` : true/false
+
 * `:checker` : string (only if check_process is true)
+
 * `:validation` : true/false
+
 * `:msg` : string, to customize the error message in validation (if activated)
 
 ### Example

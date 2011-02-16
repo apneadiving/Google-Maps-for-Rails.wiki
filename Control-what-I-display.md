@@ -7,7 +7,7 @@ You can pass a model_scope in the options to filter the data you want to be disp
 
         <%= gmaps4rails_map("User", {"model_scope" => "find(1)"}) %>
 
-2. Add the scopes you trust your model (give the name without args):
+2. Add the scopes you trust in your model (give the name without args):
 
         def self.gmaps4rails_trusted_scopes
           ["find", "another_trusted_scope"]

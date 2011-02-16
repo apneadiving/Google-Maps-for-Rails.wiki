@@ -30,7 +30,7 @@ You can customize any single marker with the other attributes:
 
 * `picture`, `width` and `height` are related to the marker
 
-* description could contain whatever html you want to be displayed in the infowindow.
+* `description` could contain whatever html you want to be displayed in the infowindow.
 
 ### Usage
 In your view:

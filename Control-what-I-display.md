@@ -2,25 +2,25 @@
 
 Include this method in your model to customize markers:
 
-   def gmaps4rails_marker_picture
+    def gmaps4rails_marker_picture
      {
       "picture" => "",
       "width" => "",
       "height" => ""
      }
-   end
+    end
 
 Note: the picture should be properly resized.
 
 Example:
 
-  def gmaps4rails_marker_picture
-    {
+    def gmaps4rails_marker_picture
+      {
       "picture" => "http://www.blankdots.com/img/github-32x32.png",
       "width" => "32",
       "height" => "32"
-    }
-  end        
+      }
+    end        
 
 ## Scopes
 

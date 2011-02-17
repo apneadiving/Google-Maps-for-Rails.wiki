@@ -11,7 +11,7 @@ The following default config will be assumed:
 
 * `:validation => true` : if the position of the address provided isn't found by google, an error will be displayed
 
-* `:lat_column => "gmaps4rails_latitude"`, `:lng_column => "gmaps4rails_longitude"` :  latitude and longitude will be saved in the tables `gmaps4rails_latitude` and `gmaps4rails_longitude`
+* `:lat => "latitude"`, `:lng => "longitude"` :  latitude and longitude will be saved in the tables `latitude` and `longitude`
 
 * `:check_process => true`, `:checker => "gmaps` : the status of the geocode, will be saved in a boolean called `gmaps`
 
@@ -19,9 +19,9 @@ The following default config will be assumed:
 
 All or part of these default behaviours can be customized with the following arguments:
 
-* `:lat_column` : string
+* `:lat` : string
 
-* `:lng_column` : string
+* `:lng` : string
 
 * `:process_geocoding` : true/false 
 
@@ -39,4 +39,4 @@ These are only used if `process_geocoding` is true:
 
 You could do the following:
 
-    acts_as_gmappable :process_geocoding => false, :lat_column` => "latitude", :lng_column => "longitude"
+    acts_as_gmappable :process_geocoding => false

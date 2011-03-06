@@ -17,7 +17,8 @@ You can customize the look and feel of your map, here are the current options:
         map_zoom : 1,
         do_clustering: true,        // clustering on/off
         clusterer_gridSize: 50,     // the larger the quicker
-        clusterer_maxZoom: 10
+        clusterer_maxZoom: 10,
+        auto_adjust: false          //if true, will automatically adjust zoom and center of the map to your markers
 
 
 ## How to set your own options

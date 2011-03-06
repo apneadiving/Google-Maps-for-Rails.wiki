@@ -61,6 +61,6 @@ In your view:
 
         <%= gmaps4rails_map(@json, { "processing" => 'json' }) %>
 
-Or with options as well:
+Or with options and shorter call:
 
-        <%= gmaps4rails_map(@json, {"processing" => 'json', "map_center_longitude" => 90}) %>
+        <%= gmaps4rails(@json, {"auto_adjust" => true }) %>

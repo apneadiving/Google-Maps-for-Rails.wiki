@@ -1,4 +1,4 @@
-When you have questions, please ask them on stackoverflow.com so that everybody gets the info.
+When you have questions, please ask them on [[stackoverflow]] so that everybody gets the info.
 
 Some solved questions here:
 

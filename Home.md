@@ -6,4 +6,6 @@
 
 4. [[Model Customization]]
 
-5. [[Miscellaneous]]
+5. [[Dynamic (or Ajax) map refresh]]
+
+6. [[Miscellaneous]]

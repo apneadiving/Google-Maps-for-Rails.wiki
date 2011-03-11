@@ -45,7 +45,7 @@ Why? because you shall never trust the params, so it’s a way to keep control.
 If you want to use your own json to initialize the map, create your json with the following attributes
 
         @json = '[
-                 {"description": "", "longitude": "", "latitude": "", "picture": "", "width": "", "height": ""},
+                 {"description": "", "title": "", "longitude": "", "latitude": "", "picture": "", "width": "", "height": ""},
                  {"longitude": "", "latitude": "" }
                 ]'
 Only `latitude` and `longitude` are mandatory. 

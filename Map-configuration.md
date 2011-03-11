@@ -6,6 +6,8 @@ Discussed here:
 
 3. Marker title
 
+4. Customizing the container or map id:
+
 ## List of Options
 You can customize the look and feel of your map, here are the current options:
 

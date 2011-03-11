@@ -8,4 +8,6 @@
 
 5. [[Dynamic (or Ajax) map refresh]]
 
-6. [[Miscellaneous]]
+6. [[HowTo + Tests]]
+
+7. [[Miscellaneous]]

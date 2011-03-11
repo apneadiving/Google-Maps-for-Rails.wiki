@@ -4,6 +4,8 @@ Discussed here:
 
 2. Infowindow
 
+3. Marker title
+
 ## List of Options
 You can customize the look and feel of your map, here are the current options:
 
@@ -37,8 +39,28 @@ To add an info window (visible when you click a marker), add this method in your
           # add here whatever html content you desire, it will be displayed when users clicks on the marker
         end
 
-The infowindow ca contain whatever you want. Example:
+The infowindow can contain whatever you want. Example:
  
         def gmaps4rails_infowindow
           "<img src=\"#{self.picture}\"> #{self.name}"
         end
+
+# Add a title to your marker
+
+To add a title (visible when you are over a marker), add this method in your model:
+
+        def gmaps4rails_title
+          # add here whatever text you desire
+        end
+
+# Customizing the container or map id:
+
+By default, your Google map will be in the following html:
+   
+        <div id="map_container"> 
+          <div id="gmaps4rails_map"></div> 
+        </div>
+
+You can customize one or the two ids this way:
+
+        <%= gmaps4rails_map(@json, { "processing" => 'json', "map_container_id" => "connections_map_container", "map_id" => "connections_map"}) %> 

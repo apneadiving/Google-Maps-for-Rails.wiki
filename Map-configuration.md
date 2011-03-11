@@ -65,4 +65,4 @@ By default, your Google map will be in the following html:
 
 You can customize one or the two ids this way:
 
-        <%= gmaps4rails(@json, { "processing" => 'json', "map_container_id" => "connections_map_container", "map_id" => "connections_map"}) %> 
+        <%= gmaps4rails(@json, { "map_container_id" => "connections_map_container", "map_id" => "connections_map"}) %> 

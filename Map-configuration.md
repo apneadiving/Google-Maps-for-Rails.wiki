@@ -1,5 +1,4 @@
 Discussed here:
-
 1. Map configuration
 
 2. Infowindow

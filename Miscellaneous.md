@@ -7,3 +7,10 @@ Some solved questions here:
 [[http://stackoverflow.com/questions/5042829/google-maps-api-key-in-gmaps4rails]]
 
 [[http://stackoverflow.com/questions/5046987/dynamically-load-google-maps-markers-with-gmaps4rails]]
+
+
+## Known Problem
+
+Please note there is an issue with jquery 1.4.4/1.5.1 + rails ujs driver + google maps API v3: clicking on markers, or using other 'live' event triggers on the page will result in a critical error on IE < 9. 
+
+There is a workaround available. For more information, please see this discussion [[http://stackoverflow.com/questions/5221787]].

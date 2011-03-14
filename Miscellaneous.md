@@ -8,6 +8,7 @@ Some solved questions here:
 
 [[http://stackoverflow.com/questions/5046987/dynamically-load-google-maps-markers-with-gmaps4rails]]
 
+[[http://stackoverflow.com/questions/5297629/gmaps4rails-setting-map-width-and-height]]
 
 ## Known Problem
 

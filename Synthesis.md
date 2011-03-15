@@ -2,7 +2,9 @@
 
     <%= gmaps({
            "map_options" => { "type" => "SATELLITE", "center_longitude" => 180, "zoom" => 3},
-           "markers"     => { "data" => @json }, #, "options" => @markers_options
+           "markers"     => { "data" => @json,
+                              # "options" => @markers_options 
+                            }, 
            "polylines"   => { "data" => '[[
                                          {"longitude": -122.214897, "latitude": 37.772323},
 					 {"longitude": -157.821856, "latitude": 21.291982},

@@ -26,8 +26,8 @@ Reference is here: [[http://code.google.com/apis/maps/documentation/javascript/r
 
     <%= 
     gmaps({ "direction" => {
-	        "data"    => { "from" => "toulon, france", "to" => "paris, france"} , 
-           	"options" => {"waypoints" => ["toulouse, france", "brest, france"], "display_panel" => true, "panel_id" => "instructions"}
+	                    "data"    => { "from" => "toulon, france", "to" => "paris, france"} , 
+           	            "options" => {"waypoints" => ["toulouse, france", "brest, france"], "display_panel" => true, "panel_id" => "instructions"}
            		  }
           })
      %>

@@ -1,6 +1,7 @@
 ## Data to provide
 
 There is no data to provide here: Google API is called directly in ajax with the information you provide listed in the following sections.
+
 Reference is here: [[http://code.google.com/apis/maps/documentation/javascript/reference.html#DirectionsRequest]]
 
 ## Display

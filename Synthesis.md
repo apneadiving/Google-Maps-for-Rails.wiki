@@ -15,7 +15,7 @@
 					 ]]', 
 	           	      # "options" => {"strokeColor"=> "#000", "strokeWeight" => 2}
 	           	     },
-	   "polygons"    => { "data" => '[[
+           "polygons"    => { "data" => '[[
 	 				{"longitude": -80.190262, "latitude": 25.774252},
 	 				{"longitude": -66.118292, "latitude": 18.466465},
 	 			        {"longitude": -64.75737, "latitude": 32.321384}
@@ -28,7 +28,7 @@
 					]',
 			     #"options" => @circles_options     
 	           	    },
-	   "direction"   => { 
+           "direction"   => { 
 	      	             "data"    => { "from" => "toulon, france", "to" => "paris, france"} , 
 	           	     "options" => {"waypoints" => ["toulouse, france", "brest, france"], "travelMode" => "DRIVING", "display_panel" => true, "panel_id" => "instructions"}
 	           	    }

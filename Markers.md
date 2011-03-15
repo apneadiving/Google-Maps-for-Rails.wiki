@@ -1,4 +1,4 @@
-# Retrieving data
+## Retrieving data
 
 Markers are the core of the gmaps4rails gem which provides useful methods to retrieve all data from the model bearing `acts_as_gmappable`.
 
@@ -11,9 +11,9 @@ Or:
     @markers = User.your_scope.to_gmaps4rails    #@markers contain valid json to pass to the view
 
 
-# Customize what is displayed
+## Customize what is displayed
 
-## Info windows 
+### Info windows 
 
 To add an infowindow (visible when you click a marker), add this method in your model:
 
@@ -27,7 +27,7 @@ The infowindow can contain whatever you want. Example:
           "<img src=\"#{self.picture}\"> #{self.name}"
         end
 
-## Add a title to your marker
+### Add a title to your marker
 
 To add a title (visible when you are over a marker), add this method in your model:
 
@@ -35,7 +35,7 @@ To add a title (visible when you are over a marker), add this method in your mod
           # add here whatever text you desire
         end
 
-## Customize each marker
+### Customize each marker
 
 Include this method in your model to customize markers:
 
@@ -59,9 +59,9 @@ Example:
       }
     end        
 
-# Creating your own json
+## Creating your own json
 
-## Format
+### Format
 If you want to use your own json to initialize the map, create your json with the following attributes
 
         @markers = '[
@@ -76,14 +76,14 @@ You can customize any single marker with the other attributes:
 
 * `description` could contain whatever html you want to be displayed in the infowindow.
 
-# Displaying your markers
+## Displaying your markers
 
-## Basic
+### Basic
 In your view:
 
     <%= gmaps("markers" => { "data" => @markers }) %>
 
-## Options
+### Options
 
 Options for markers are:
 * marker_picture

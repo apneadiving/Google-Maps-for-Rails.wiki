@@ -35,7 +35,7 @@ It creates the json that would be passed to google, in accordance with the detai
 
 ## Destination function
 
-I follow instructions from here: [[http://code.google.com/apis/maps/documentation/directions/#RequestParameters]]
+Details here: [[http://code.google.com/apis/maps/documentation/directions/#RequestParameters]]
 
     Gmaps4rails.destination(start_end, options={}, output="pretty")
 

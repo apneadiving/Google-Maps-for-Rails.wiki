@@ -5,12 +5,8 @@ Valid json should be like:
     [
      //first element of the array, describing the first polyline
      [
-     //first hash here could optionally contain settings for the current polyline (which won't use defaults then)
-     {
-      "strokeColor": "#FF0000",
-      "strokeOpacity": 0.3,
-      "strokeWeight": 1
-     },
+     //first element of the polyline can optionally contain customization
+     {"strokeColor": "#000"},
      //other hashes simply contain longitude and latitude
      {"longitude": -80.190262, "latitude": 25.774252},
      {"longitude": -66.118292, "latitude": 18.466465},

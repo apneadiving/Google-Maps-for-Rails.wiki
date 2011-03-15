@@ -20,6 +20,7 @@ Reference is here: [[http://code.google.com/apis/maps/documentation/javascript/r
 * `unitSystem`   : string, "IMPERIAL" or "METRIC"	
 * `waypoints`	 : Array of strings
 
+
 * `display_panel`      : boolean, default to false. If true, displays direction indications in a container. You should set it's id below
 * `panel_id`: string, provide the id of the container you want to display the instructions
 

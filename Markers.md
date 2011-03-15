@@ -92,6 +92,12 @@ Options for markers are:
 
 * marker_length
 
+* do_clustering, to cluster makers, default to true
+
+* clusterer_gridSize, the more the quicker but the less precise, default to 50
+
+* clusterer_maxZoom, define at which zoom level clusterer is disabled, default to 10	
+
 These options set default styling for your markers.
 
 You can pass options this way:

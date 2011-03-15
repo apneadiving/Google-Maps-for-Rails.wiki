@@ -29,8 +29,8 @@
                               #"options" => @circles_options     
 	           	    },
            "direction"   => { 
-	      	             "data"    => { "from" => "toulon, france", "to" => "paris, france"} , 
-	           	     "options" => {"waypoints" => ["toulouse, france", "brest, france"], "travelMode" => "DRIVING", "display_panel" => true, "panel_id" => "instructions"}
-	           	    }
+                             "data"    => { "from" => "toulon, france", "to" => "paris, france"} , 
+                             "options" => {"waypoints" => ["toulouse, france", "brest, france"], "travelMode" => "DRIVING", "display_panel" => true, "panel_id" => "instructions"}
+                            }
          })
     %>

@@ -6,6 +6,11 @@ Say your `User` model contains `acts_as_gmappable`, then:
 
     @markers = User.all.to_gmaps4rails    #@markers contain valid json to pass to the view
 
+Or:
+
+    @markers = User.your_scope.to_gmaps4rails    #@markers contain valid json to pass to the view
+
+
 # Customize what is displayed
 
 ## Info windows 

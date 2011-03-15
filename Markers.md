@@ -86,7 +86,6 @@ In your view:
 ## Options
 
 Options for markers are:
-
 * marker_picture
 
 * marker_width

@@ -1,3 +1,5 @@
+##Mix different kinds of data
+
     <%= gmaps({
            "map_options" => { "type" => "SATELLITE", "center_longitude" => 180, "zoom" => 3},
            "markers"     => { "data" => @json }, #, "options" => @markers_options
@@ -20,7 +22,7 @@
 	 				]]', 
    			      #"options" => @polygons_options    
 	        	    },
-	   "circles"     => { "data" => '[
+           "circles"     => { "data" => '[
 					{"longitude": -122.214897, "latitude": 37.772323, "radius": 1000000},
 					{"longitude": 122.214897, "latitude": 37.772323, "radius": 1000000, "strokeColor": "#FF0000"}
 					]',

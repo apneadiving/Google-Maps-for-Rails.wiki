@@ -86,17 +86,18 @@ In your view:
 ### Options
 
 Options for markers are:
-* marker_picture
 
-* marker_width
+* `marker_picture`
 
-* marker_length
+* `marker_width`
 
-* do_clustering, to cluster makers, default to true
+* `marker_length`
 
-* clusterer_gridSize, the more the quicker but the less precise, default to 50
+* `do_clustering`, to cluster makers, default to true
 
-* clusterer_maxZoom, define at which zoom level clusterer is disabled, default to 10	
+* `clusterer_gridSize`, the more the quicker but the less precise, default to 50
+
+* `clusterer_maxZoom`, define at which zoom level clusterer is disabled, default to 10	
 
 These options set default styling for your markers.
 

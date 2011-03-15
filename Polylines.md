@@ -43,7 +43,7 @@ Valid json should be like:
 Simply pass options you want to override in a hash.
 
     <%= gmaps({
-           "polygons"    => { "data" => @polygons    , "options" => { "strokeColor" => "#000" } }
+           "polylines"    => { "data" => @polylines    , "options" => { "strokeColor" => "#000" } }
          })
      %>
 

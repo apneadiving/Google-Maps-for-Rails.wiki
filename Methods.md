@@ -1,6 +1,6 @@
-## Gmaps4rails.geocode(address)
+## Geocode function
 
-This method retrieves an Array of Hash of potential coordinates.
+`Gmaps4rails.geocode(address)` retrieves an Array of Hash of potential coordinates.
 
 Each hash is made up: `latitude`, `longitude` and `matched_adress` retrieved by Google.
 
@@ -101,3 +101,18 @@ Example:
       }, 
       "pretty"
       )
+
+### Errors
+It could raise two kinds of exception:
+
+1. DirectionStatus
+Basically, Google can't find any path from the data you provided: 
+         raise Gmaps4rails::GeocodeStatus, "The query you passed seems invalid, status was: #{parse["status"]}.
+         Request was: #{request}"
+
+2. DirectionNetStatus
+No Http Success.
+
+       raise Gmaps4rails::DirectionNetStatus, "The request sent to google was invalid (not http success): #{request}.
+       Response was: #{resp}"
+

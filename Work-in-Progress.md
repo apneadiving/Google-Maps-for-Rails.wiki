@@ -1,4 +1,4 @@
-# 
+## Destination function
 
 I follow instructions from here: [[http://code.google.com/apis/maps/documentation/directions/#RequestParameters]]
 
@@ -27,7 +27,10 @@ I follow instructions from here: [[http://code.google.com/apis/maps/documentatio
     - clean: renders the result from Google without the encoded polylines
 
     - raw: renders the raw result from Google
-  
+ 
+
+## Destination results
+
 Result is an Array of legs (according to Google: "Each element in the legs array specifies a single leg of the journey from the origin to the destination in the calculated route.").
 One leg contains several steps: "A step is the most atomic unit of a direction's route, containing a single step describing a specific, single instruction on the journey."
 

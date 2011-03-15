@@ -4,7 +4,7 @@ I follow instructions from here: [[http://code.google.com/apis/maps/documentatio
 
     Gmaps4rails.destination(start_end, options={}, output="pretty")
 
-* start_end is a Hash: { "from" => "", "to" => "" }
+* start_end is a Hash: `{ "from" => "", "to" => "" }`
  
 * options can contain the following data:
 

@@ -1,7 +1,7 @@
 ## Default Configuration
 Here are the defaults used for the map:
 
-    map_container:        "map_container",
+   map_container_id:        "map_container",
     map_id:               "gmaps4rails_map",
     map_type:             "ROADMAP",   // HYBRID, ROADMAP, SATELLITE, TERRAIN
     map_center_latitude : 0,

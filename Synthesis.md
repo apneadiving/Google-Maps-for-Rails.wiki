@@ -20,13 +20,13 @@
 	 				{"longitude": -66.118292, "latitude": 18.466465},
 	 			        {"longitude": -64.75737, "latitude": 32.321384}
 	 				]]', 
-   			      #"options" => @polygons_options    
+                              #"options" => @polygons_options    
 	        	    },
            "circles"     => { "data" => '[
 					{"longitude": -122.214897, "latitude": 37.772323, "radius": 1000000},
 					{"longitude": 122.214897, "latitude": 37.772323, "radius": 1000000, "strokeColor": "#FF0000"}
 					]',
-			     #"options" => @circles_options     
+                              #"options" => @circles_options     
 	           	    },
            "direction"   => { 
 	      	             "data"    => { "from" => "toulon, france", "to" => "paris, france"} , 

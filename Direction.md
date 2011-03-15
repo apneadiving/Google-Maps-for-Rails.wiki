@@ -7,7 +7,7 @@ Reference is here: [[http://code.google.com/apis/maps/documentation/javascript/r
 
     <%= gmaps({
            "direction"   => { "data" => { "from" => "Paris, france", "to" => "Toulon, france" } }
-             })
+                })
      %>
 
 ## Options

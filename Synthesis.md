@@ -23,9 +23,9 @@
                               #"options" => @polygons_options
                              },
            "circles"     => { "data" => '[
-					{"longitude": -122.214897, "latitude": 37.772323, "radius": 1000000},
-					{"longitude": 122.214897, "latitude": 37.772323, "radius": 1000000, "strokeColor": "#FF0000"}
-					]',
+                                          {"longitude": -122.214897, "latitude": 37.772323, "radius": 1000000},
+                                          {"longitude": 122.214897, "latitude": 37.772323, "radius": 1000000, "strokeColor": "#FF0000"}
+                                         ]',
                                #"options" => @circles_options
                              },
            "direction"   => { 

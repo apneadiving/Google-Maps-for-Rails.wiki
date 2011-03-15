@@ -1,6 +1,6 @@
 ## Data to provide
 
-Valid json to provide is an Array.
+Valid json to provide should be like:
 
     [
      //first element of the array, describing the first polygon
@@ -25,6 +25,7 @@ Valid json to provide is an Array.
      {"longitude":  10, "latitude":  10},
      {"longitude": -10, "latitude": -10}
      ]
+     //add as many array as you want
     ]
 
 ## Default display configuration:

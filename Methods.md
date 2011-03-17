@@ -29,9 +29,25 @@ No Http Success.
 
 ## to_gmaps4rails
 
-Could follow an array of objects or a single object.
+There are 3 implementations of this method:
 
-It creates the json that would be passed to google, in accordance with the details you gave.
+### Model instance
+
+After a model instance, it creates the json to use to display one marker.
+
+### Array
+
+After an Array of objects (basically when you do `User.all`), it creates the json for all markers representing the objects of the array.
+
+### Hash
+
+After a Hash, it creates the javascript for a view. 
+
+The Hash format should look like the one you see in [[https://github.com/apneadiving/Google-Maps-for-Rails/wiki/Synthesis]].
+
+By default, this function doesn't prepare the javascript to initialize the map. So you can use it to update your current map.
+
+If you want to create a map, use it this way: `asstes_hash.to_gmaps4rails(true)`
 
 ## Destination function
 

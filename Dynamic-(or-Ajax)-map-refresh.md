@@ -11,3 +11,5 @@ If you want to add markers to those already displayed (it doesn't check duplicat
      Gmaps4Rails.add_markers(your_markers_json_string);     //this is a JS function
 
 Notice that you can use all javascript functions written in `gmaps4rails.js` directly. I hope the file has enough comments to make everything clear.
+
+You can generate javascript to update your map the same way it's used to create it. Simply use the `to_gmaps4rails` method after your hash as described here: [[https://github.com/apneadiving/Google-Maps-for-Rails/wiki/Methods]]

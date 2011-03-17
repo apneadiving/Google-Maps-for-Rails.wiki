@@ -1,5 +1,7 @@
 ##Mix different kinds of data
 
+To display several kind of data at the same time, simply add these to the hash.
+
     <%= gmaps({
            "map_options" => { "type" => "SATELLITE", "center_longitude" => 180, "zoom" => 3},
            "markers"     => { "data" => @json,

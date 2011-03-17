@@ -78,14 +78,13 @@ You can customize any single marker with the other attributes:
 
 ## Displaying your markers
 
-### Basic
-
 ## Standard
 In your view:
 
     <%= gmaps("markers" => { "data" => @markers }) %>
 
 ## Shortcut
+In your view:
 
     <%= gmaps4rails(@markers) %>
 

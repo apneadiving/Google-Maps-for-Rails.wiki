@@ -77,7 +77,6 @@ You can customize any single marker with the other attributes:
 * `description` could contain whatever html you want to be displayed in the infowindow.
 
 ## Displaying your markers
-
 ## Standard
 In your view:
 

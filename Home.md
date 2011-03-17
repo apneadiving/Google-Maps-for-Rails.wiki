@@ -4,7 +4,6 @@
 * [[Polygons]]
 * [[Polylines]]
 * [[Direction]]
-
 * [[Display All!]]
 
 * [[Methods]]

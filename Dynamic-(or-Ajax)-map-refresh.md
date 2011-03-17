@@ -2,6 +2,8 @@ Gmaps4rails allows you to update your map on the fly.
 
 Check here the valid json format you should provide: [[https://github.com/apneadiving/Google-Maps-for-Rails/wiki/Control-what-I-display]]
 
+## Markers
+
 If you want to replace the current markers with your new ones:
  
      Gmaps4Rails.replace_markers(your_markers_json_string); //this is a JS function
@@ -9,6 +11,8 @@ If you want to replace the current markers with your new ones:
 If you want to add markers to those already displayed (it doesn't check duplicates):
 
      Gmaps4Rails.add_markers(your_markers_json_string);     //this is a JS function
+
+## Others
 
 Notice that you can use all javascript functions written in `gmaps4rails.js` directly. I hope the file has enough comments to make everything clear.
 

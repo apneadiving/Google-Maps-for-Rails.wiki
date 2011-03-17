@@ -4,7 +4,8 @@
 * [[Polygons]]
 * [[Polylines]]
 * [[Direction]]
-* [[Synthesis]]
+
+* [[Display All!]]
 
 * [[Methods]]
 * [[Model Customization]]

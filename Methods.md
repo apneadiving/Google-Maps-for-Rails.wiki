@@ -47,7 +47,7 @@ The Hash format should look like the one you see in [[https://github.com/apneadi
 
 By default, this function doesn't prepare the javascript to initialize the map. So you can use it to update your current map.
 
-If you want to create a map, use it this way: `asstes_hash.to_gmaps4rails(true)`
+If you want to create or reset a map, use it this way: `assets_hash.to_gmaps4rails(true)`
 
 ## Destination function
 

@@ -47,7 +47,7 @@ The Hash format should look like the one you see in [[https://github.com/apneadi
 
 By default, this function doesn't reset your current map.
 
-If you want to create or reset your map, type this : `assets_hash.to_gmaps4rails(true)`
+If you want to create or reset your map, type this : `<%=raw assets_hash.to_gmaps4rails(true) %>`
 
 ## Destination function
 

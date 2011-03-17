@@ -79,9 +79,17 @@ You can customize any single marker with the other attributes:
 ## Displaying your markers
 
 ### Basic
+
+## Standard
 In your view:
 
     <%= gmaps("markers" => { "data" => @markers }) %>
+
+## Shortcut
+
+    <%= gmaps4rails(@markers) %>
+
+This displays the markers with `auto-adjust` option set to true. No other option could be passed this way.
 
 ### Options
 

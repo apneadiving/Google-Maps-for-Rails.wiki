@@ -41,13 +41,13 @@ After an Array of objects (basically when you do `User.all`), it creates the jso
 
 ### Hash
 
-After a Hash, it creates the javascript for a view. 
+After a Hash, it creates the javascript for a view. So use it within `<script>`. 
 
-The Hash format should look like the one you see in [[https://github.com/apneadiving/Google-Maps-for-Rails/wiki/Synthesis]].
+The Hash format should look like the one you see in [[https://github.com/apneadiving/Google-Maps-for-Rails/wiki/Display-All!]].
 
-By default, this function doesn't prepare the javascript to initialize the map. So you can use it to update your current map.
+By default, this function doesn't reset your current map.
 
-If you want to create or reset a map, use this within `<script>`: `assets_hash.to_gmaps4rails(true)`
+If you want to create or reset your map, type this : `assets_hash.to_gmaps4rails(true)`
 
 ## Destination function
 

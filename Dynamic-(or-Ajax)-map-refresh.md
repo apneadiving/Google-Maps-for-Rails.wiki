@@ -10,10 +10,4 @@ If you want to add markers to those already displayed (it doesn't check duplicat
 
      Gmaps4Rails.add_markers(your_markers_json_string);     //this is a JS function
 
-Notice that you can update all options described here: [[https://github.com/apneadiving/Google-Maps-for-Rails/wiki/Map-configuration]]
-
-Just type:
-
-    Gmaps4rails.do_clustering = false; // to cancel clustering, JS function
-    Gmaps4rails.auto_adjust   = true;  // to enable auto-adjust in map
-     
+Notice that you can use all javascript functions written in `gmaps4rails.js` directly. I hope the file has enough comments to make everything clear.

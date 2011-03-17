@@ -22,5 +22,5 @@ Will be available in releas 0.6.0
 
 You can prevent the `gmaps4rails.css` file to be loaded by passing `false` as a second argument.
 
-    gmaps( data_hash, false)
-    gmaps4rails( markers_json, false)
+    <%= gmaps( data_hash, false)          %>
+    <%= gmaps4rails( markers_json, false) %>

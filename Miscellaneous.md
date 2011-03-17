@@ -18,7 +18,7 @@ There is a workaround available. For more information, please see this discussio
 
 ## CSS Loading
 
-Will be available in releas 0.6.0
+Will be available in release 0.6.0
 
 You can prevent the `gmaps4rails.css` file to be loaded by passing `false` as a second argument.
 

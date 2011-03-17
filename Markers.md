@@ -77,12 +77,12 @@ You can customize any single marker with the other attributes:
 * `description` could contain whatever html you want to be displayed in the infowindow.
 
 ## Displaying your markers
-## Standard
+### Standard
 In your view:
 
     <%= gmaps("markers" => { "data" => @markers }) %>
 
-## Shortcut
+### Shortcut
 In your view:
 
     <%= gmaps4rails(@markers) %>

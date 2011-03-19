@@ -7,6 +7,8 @@ Here are the defaults used for the map:
     center_latitude : 0,
     center_longitude: 0,
     zoom :            1,           // initial zoom
+    maxZoom:       null,           //max zoom level
+    minZoom:       null,           //min zoom level   
     auto_adjust :         false,       // adjust the map to the markers if set to true
 
 The Google map will be embedded in he following html:

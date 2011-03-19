@@ -105,6 +105,10 @@ Options for markers are:
 
 * `clusterer_maxZoom`, define at which zoom level clusterer is disabled, default to 10	
 
+* `randomize: false`,  Google maps can't display two markers which have the same coordinates. This randomizer enables to prevent this situation to happen.
+
+* `max_random_distance: 100`  in meters. Each marker coordinate could be altered by this distance in a random direction
+
 These options set default styling for your markers.
 
 You can pass options this way:

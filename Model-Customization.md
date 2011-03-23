@@ -13,7 +13,7 @@ The following default config will be assumed:
 
 * `:lat => "latitude"`, `:lng => "longitude"` :  latitude and longitude will be saved in the tables `latitude` and `longitude`
 
-* `:check_process => true`, `:checker => "gmaps` : the status of the geocode, will be saved in a boolean called `gmaps`
+* `:check_process => true`, `:checker => "gmaps"` : the status of the geocode, will be saved in a boolean called `gmaps`
 
 ### Custom
 

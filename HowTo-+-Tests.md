@@ -7,3 +7,5 @@ This will let you:
 
 
 The tests only cover the `acts_as_gmappable` methods so far. Feel free to propose extensions.
+
+To run the gem's tests, go to `/test/dummy`and type `rake spec`.

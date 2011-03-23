@@ -27,7 +27,7 @@ All or part of these default behaviours can be customized with the following arg
 
 These are only used if `process_geocoding` is true:
 
-* `:check_process` : true/false
+* `:check_process` : true/false (if set to false, geocoding will be made at every save/update)
 
 * `:checker` : string (only if check_process is true)
 

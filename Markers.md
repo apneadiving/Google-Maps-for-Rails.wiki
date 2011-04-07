@@ -59,6 +59,23 @@ Example:
       }
     end        
 
+### Create a list of your Markers in your html
+
+in your model
+
+    def gmaps4rails_sidebar
+      "<span class="foo">#{name}</span>" #put whatever you want here
+    end
+
+In your view, you must add a `<ul>`
+
+    <ul id="markers_list">  </ul>
+
+and call `gmaps4rails` properly:
+
+    <%= gmaps("markers" => {"data" => @json, "options" => {"list_container" => "markers_list" } }) %>
+ 
+
 ## Creating your own json
 
 ### Format
@@ -108,6 +125,8 @@ Options for markers are:
 * `randomize: false`,  Google maps can't display two markers which have the same coordinates. This randomizer enables to prevent this situation from happening.
 
 * `max_random_distance: 100`  in meters. Each marker coordinate could be altered by this distance in a random direction
+
+* `list_container: null`,  if a string is passed, it will be assumed that it's the id of the `<ul>` in which you want the list of markers to be included. Define `gmaps4rails_sidebar` method in your model to customize what you want to be displayed in each `<li>`
 
 These options set default styling for your markers.
 

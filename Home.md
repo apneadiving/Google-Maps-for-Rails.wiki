@@ -11,3 +11,5 @@
 * [[Dynamic (or Ajax) map refresh]]
 * [[HowTo + Tests]]
 * [[Miscellaneous]]
+
+* [[Changelog]]

@@ -82,7 +82,7 @@ and call `gmaps4rails` properly:
 If you want to use your own json to initialize the map, create your json with the following attributes
 
         @markers = '[
-                 {"description": "", "title": "", "longitude": "", "latitude": "", "picture": "", "width": "", "height": ""},
+                 {"description": "", "title": "", "sidebar": "", "longitude": "", "latitude": "", "picture": "", "width": "", "height": ""},
                  {"longitude": "", "latitude": "" }
                 ]'
 Only `latitude` and `longitude` are mandatory. 
@@ -92,6 +92,8 @@ You can customize any single marker with the other attributes:
 * `picture`, `width` and `height` are related to the marker
 
 * `description` could contain whatever html you want to be displayed in the infowindow.
+
+* `sidebar` contains the data to be displayed in the list of marker
 
 ## Displaying your markers
 ### Standard

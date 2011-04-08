@@ -6,6 +6,16 @@ Check here the valid json format you should provide: [[https://github.com/apnead
 
 You should at least initialize a map. The minimum you could do is `<%= gmaps({}) %>`
 
+## Callback
+
+If you want to create a callback called once the map and items are created, include the following code in your view:
+
+    <script type="text/javascript" charset="utf-8">
+    function gmaps4rails_callback() {
+       //whatever you want here
+    }
+    </script>
+
 ## Markers
 
 If you want to replace the current markers with your new ones:

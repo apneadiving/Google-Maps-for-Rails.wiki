@@ -12,6 +12,8 @@ Some solved questions here:
 
 [[http://stackoverflow.com/questions/5593718/googlemap-handle-event-in-rails]]
 
+[[http://stackoverflow.com/questions/5596996/add-marker-with-google-maps-for-rails/5599653#5599653]]
+
 ## Known Problem
 
 Please note there is an issue with jquery 1.4.4/1.5.1 + rails ujs driver + google maps API v3: clicking on markers, or using other 'live' event triggers on the page will result in a critical error on IE < 9. 

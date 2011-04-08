@@ -1,5 +1,11 @@
 Beginned a bit late but...
 
+###0.7.4
+
+* corrected the js `clear_markers` function: remove markers from clusterer
+
+* changed the js `replace_marker` function: reset sidebar content
+
 ###0.7.3
 fixed regression in `gmaps4rails.js`, `function clear_markers()`
 

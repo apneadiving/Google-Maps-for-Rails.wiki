@@ -1,5 +1,3 @@
-Beginned a bit late but...
-
 ###0.7.5
 * now Geocoding retrieves the bounds of the location searched
 

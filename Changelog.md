@@ -1,5 +1,15 @@
 Beginned a bit late but...
 
+###0.7.5
+
+* now Geocoding retrieves the bounds of the location searched
+
+* Geocoding can output raw result from google
+
+* Map can be adjusted to bounds provided as configuration
+
+* js refactored & cleaned-up
+
 ###0.7.4
 
 * corrected the js `clear_markers` function: remove markers from clusterer

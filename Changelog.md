@@ -3,7 +3,7 @@
 
 * Geocoding can output raw result from google
 
-* Map can be adjusted to bounds provided as configuration
+* Map can be adjusted to bounds provided in configuration
 
 * js refactored & cleaned-up
 

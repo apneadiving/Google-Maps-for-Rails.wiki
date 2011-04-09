@@ -1,19 +1,24 @@
 ## Geocode function
 
+###Processed Results
 `Gmaps4rails.geocode(address)` retrieves an Array of Hash of potential coordinates.
 
-Each hash is made up: `latitude`, `longitude` and `matched_adress` retrieved by Google.
+Each hash is made up: `latitude`, `longitude`, `matched_adress` and `bounds retrieved by Google.
 
 Here is an example:
 
     Gmaps4rails.geocode("Caroline")
     => [
-        {:lat=>-9.9599095, :lng=>-150.2052861, :matched_address=>"Millennium Island, French Polynesia"}, 
-        {:lat=>44.72083, :lng=>-88.89139, :matched_address=>"Caroline, WI, USA"}, 
-        {:lat=>42.37833, :lng=>-76.29583, :matched_address=>"Caroline, NY 14817, USA"}, 
+        {:lat=>-9.9599095, :lng=>-150.2052861, :matched_address=>"Millennium Island, French Polynesia", :bounds=>{"northeast"=>{"lng"=>-150.1958942, "lat"=>-9.9033296}, "southwest"=>{"lng"=>-150.2351189, "lat"=>-10.0108617}}},
+        {:lat=>44.72083, :lng=>-88.89139, :matched_address=>"Caroline, WI 54928, USA", :bounds=>nil}, {:lat=>42.37833, :lng=>-76.29583, :matched_address=>"Caroline, NY 14817, USA", :bounds=>nil} 
         #many other results...
        ]
 
+###Raw results from Google
+
+    Gmaps4rails.geocode(address, true)
+
+###Exceptions
 It could raise two kinds of exception:
 
 1. GeocodeStatus

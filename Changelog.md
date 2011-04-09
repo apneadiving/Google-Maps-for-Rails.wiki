@@ -1,7 +1,6 @@
 Beginned a bit late but...
 
 ###0.7.5
-
 * now Geocoding retrieves the bounds of the location searched
 
 * Geocoding can output raw result from google
@@ -11,7 +10,6 @@ Beginned a bit late but...
 * js refactored & cleaned-up
 
 ###0.7.4
-
 * corrected the js `clear_markers` function: remove markers from clusterer
 
 * changed the js `replace_marker` function: reset sidebar content

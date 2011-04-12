@@ -6,7 +6,7 @@ To display several kind of data at the same time, simply add these to the hash.
         "map_options" => { "type" => "SATELLITE", "center_longitude" => 180, "zoom" => 3, "auto_adjust" => true},
         "markers"     => { "data" => '[{ "description": "", "title": "", "longitude": "5.9311119", "latitude": "43.1251606", "picture": "", "width": "", "height": "" } ,{ "description": "", "title": "", "longitude": "2.3509871", "latitude": "48.8566667", "picture": "", "width": "", "height": "" } ]',
   											 },
-        "polylines"   => { "data" => '[[
+        "polylines"   => { "data" => ' [[
                              {"longitude": -122.214897, "latitude": 37.772323},
                              {"longitude": -157.821856, "latitude": 21.291982},
                              {"longitude": 178.431, "latitude": -18.142599},
@@ -29,5 +29,5 @@ To display several kind of data at the same time, simply add these to the hash.
          "direction"   => { "data"    => { "from" => "toulon, france", "to" => "paris, france"} ,
                             "options" => {"waypoints" => ["toulouse, france", "brest, france"], "travelMode" => "DRIVING", "display_panel" => true, "panel_id" => "instructions"}
 	 }
-         }
-         %>
+        })
+        %>

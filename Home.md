@@ -12,4 +12,5 @@
 * [[HowTo + Tests]]
 * [[Miscellaneous]]
 
+* [[Screencasts]]
 * [[Changelog]]

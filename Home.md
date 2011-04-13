@@ -1,3 +1,5 @@
+* [[Screencasts]]
+
 * [[Map]]
 * [[Markers]]
 * [[Circles]]
@@ -12,5 +14,4 @@
 * [[HowTo + Tests]]
 * [[Miscellaneous]]
 
-* [[Screencasts]]
 * [[Changelog]]

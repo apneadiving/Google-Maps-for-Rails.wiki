@@ -1,5 +1,5 @@
 ###0.7.6
-* gmaps4rails.js scanned here: http://www.javascriptlint.com/online_lint.php
+* `gmaps4rails.js` scanned here: [[http://www.javascriptlint.com/online_lint.php]]
 
 * default colors modified to fit google's expectations
  

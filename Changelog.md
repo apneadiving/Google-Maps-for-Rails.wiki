@@ -1,3 +1,8 @@
+###0.7.6
+* gmaps4rails.js scanned here: http://www.javascriptlint.com/online_lint.php
+
+* default colors modified to fit google's expectations
+ 
 ###0.7.5
 * now Geocoding retrieves the bounds of the location searched
 

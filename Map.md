@@ -10,7 +10,7 @@ Here are the defaults used for the map:
     maxZoom:       null,           //max zoom level
     minZoom:       null,           //min zoom level   
     auto_adjust :  false,          //adjust the map to the markers if set to true
-    auto_zoom:     false           //comes with auto_adjust. Choose whether or not you want to use an automatic zoom or the one you set in the 'zoom' option.
+    auto_zoom:     true           //comes with auto_adjust. Choose whether or not you want to use an automatic zoom or the one you set in the 'zoom' option.
     bounds:  []                    //adjust map to these limits. Should be [{"lat": , "lng": }, {"lat": , "lng": } ...]
 
 The Google map will be embedded in the following html:

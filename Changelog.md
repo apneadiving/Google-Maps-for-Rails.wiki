@@ -1,3 +1,6 @@
+###0.7.7
+* fixed compatibility with IE6 & IE7
+
 ###0.7.6
 * `gmaps4rails.js` scanned here: [[http://www.javascriptlint.com/online_lint.php]]
 

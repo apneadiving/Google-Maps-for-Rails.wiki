@@ -1,3 +1,7 @@
+###0.7.8
+* made json lighter thus quicker
+* fixed `gmaps4rails_callback`
+
 ###0.7.7
 * fixed compatibility with IE6 & IE7
 

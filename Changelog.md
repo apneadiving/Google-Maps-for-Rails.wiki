@@ -1,3 +1,6 @@
+###0.7.9
+* Fixes regressions of 0.7.8
+
 ###0.7.8
 * made json lighter thus quicker
 * fixed `gmaps4rails_callback`

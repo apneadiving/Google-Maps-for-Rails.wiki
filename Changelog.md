@@ -1,3 +1,10 @@
+###0.8.0
+* can pass directly a db column name instead of using default `gmaps4rails_address` method
+
+* can retrieve directly the normalized address given by google
+
+* `checker` can now be a method instead of a db column boolean
+
 ###0.7.9
 * Fixes regressions of 0.7.8
 

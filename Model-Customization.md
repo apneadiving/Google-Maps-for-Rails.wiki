@@ -13,7 +13,9 @@ The following default config will be assumed:
 
 * `:lat => "latitude"`, `:lng => "longitude"` :  latitude and longitude will be saved in the tables `latitude` and `longitude`
 
-* `:check_process => true`, `:checker => "gmaps"` : the status of the geocode, will be saved in a boolean called `gmaps`
+* `:check_process => true`, `:checker => "gmaps"` : the status of the geocode, will be checked in a method or in db column boolean called `gmaps`
+
+* `:address =>"gmaps4rails_address"`: will look for the default `gmaps4rails_address`
 
 ### Custom
 
@@ -29,11 +31,15 @@ These are only used if `process_geocoding` is true:
 
 * `:check_process` : true/false (if set to false, geocoding will be made at every save/update)
 
-* `:checker` : string (only if check_process is true)
+* `:checker` : string (only if check_process is true), could be a method or a db column boolean
 
 * `:validation` : true/false
 
 * `:msg` : string, to customize the error message in validation (if activated)
+
+* `:address` : string it could be a method or even a db column name.
+
+* `normalized_address` : string, you can retrieve directly the address matched by google. Set here in which db column you want it to be saved.
 
 ### Example
 

@@ -1,3 +1,6 @@
+###0.8.1
+* now triggering google js with `onloadcallback`
+
 ###0.8.0
 * can pass directly a db column name instead of using default `gmaps4rails_address` method
 

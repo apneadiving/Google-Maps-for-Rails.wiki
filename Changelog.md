@@ -1,3 +1,6 @@
+###0.8.2
+* fixed bug when initializing map without any marker.
+
 ###0.8.1
 * now triggering google js with `onloadcallback`
 

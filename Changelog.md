@@ -1,3 +1,6 @@
+###0.8.3
+* Removed an unfortunate `.rvmrc` file
+
 ###0.8.2
 * fixed bug when initializing map without any marker.
 

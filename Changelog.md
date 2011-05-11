@@ -1,3 +1,8 @@
+###0.8.4
+* changed helpers inclusion to avoid conflict with application helper when other gems included
+
+* added generator to copy assets
+ 
 ###0.8.3
 * Removed an unfortunate `.rvmrc` file
 

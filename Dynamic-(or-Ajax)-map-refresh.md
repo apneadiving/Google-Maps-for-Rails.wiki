@@ -20,11 +20,11 @@ If you want to create a callback called once the map and items are created, incl
 
 If you want to replace the current markers with your new ones:
  
-     Gmaps4Rails.replace_markers(your_markers_json_string); //this is a JS function
+     Gmaps4Rails.replace_markers(your_markers_json_array); //this is a JS function
 
 If you want to add markers to those already displayed (it doesn't check duplicates):
 
-     Gmaps4Rails.add_markers(your_markers_json_string);     //this is a JS function
+     Gmaps4Rails.add_markers(your_markers_json_array);     //this is a JS function
 
 ## Others
 

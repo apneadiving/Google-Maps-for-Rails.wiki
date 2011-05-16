@@ -130,6 +130,8 @@ Options for markers are:
 
 * `list_container: null`,  if a string is passed, it will be assumed that it's the id of the `<ul>` in which you want the list of markers to be included. Define `gmaps4rails_sidebar` method in your model to customize what you want to be displayed in each `<li>`
 
+* `anchor: null`,  Anchor position of the marker image. Default is null <=> bottom_center, you can set options: top_left, top_center, top_right, center_left, center, center_right, bottom_right, bottom_center, bottom_left
+
 * `custom_clusterer_pictures`: see help below
 
 These options set default styling for your markers.

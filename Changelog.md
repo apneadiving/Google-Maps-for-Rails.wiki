@@ -1,3 +1,10 @@
+###0.8.5
+* added map options: `disableDefaultUI`, `disableDoubleClickZoom`, `draggable`
+
+* added geoloc of user: `detect_location`, `center_on_user``
+
+* added clusterer icons customization `custom_cluster_pictures`
+
 ###0.8.4
 * changed helpers inclusion to avoid conflict with application helper when other gems included
 

@@ -3,7 +3,7 @@
 
 * added geoloc of user: `detect_location`, `center_on_user``
 
-* added clusterer icons customization `custom_cluster_pictures`
+* added marker options: `anchor`, and clusterer icons customization: `custom_cluster_pictures`
 
 ###0.8.4
 * changed helpers inclusion to avoid conflict with application helper when other gems included

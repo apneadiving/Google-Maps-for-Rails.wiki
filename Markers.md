@@ -130,9 +130,33 @@ Options for markers are:
 
 * `list_container: null`,  if a string is passed, it will be assumed that it's the id of the `<ul>` in which you want the list of markers to be included. Define `gmaps4rails_sidebar` method in your model to customize what you want to be displayed in each `<li>`
 
+* `custom_clusterer_pictures`: see help below
+
 These options set default styling for your markers.
 
 You can pass options this way:
 
     <%= gmaps("markers" => { "data" => @markers, "options" => { "marker_picture" => your_pic, "marker_width" => 22, "marker_length" => 32 } }) %>
 
+### Customize 
+
+You can customize the pics used by the clusterer by setting the following js function in your code:
+
+    function gmaps_custom_clusterer_pic() {
+      var url = "http://gmaps-utility-library.googlecode.com/svn/trunk/markerclusterer/1.0";
+      return [{
+        url: url + '/images/heart30.png',
+        height: 26,
+        width: 30,
+      },
+      {
+        url: url + '/images/heart40.png', 
+        height: 35,
+        width: 40,
+      },
+      {
+        url: url + '/images/heart50.png',
+        width: 50,
+        height: 44,
+      }];
+    }

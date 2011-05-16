@@ -140,7 +140,9 @@ You can pass options this way:
 
 ### Customize 
 
-You can customize the pics used by the clusterer by setting the following js function in your code:
+You can customize the pics used by the clusterer by setting the `gmaps_custom_clusterer_pic` js function in your code.
+
+Here is an example:
 
     function gmaps_custom_clusterer_pic() {
       var url = "http://gmaps-utility-library.googlecode.com/svn/trunk/markerclusterer/1.0";

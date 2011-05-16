@@ -38,11 +38,16 @@ Pass any option you want this way:
 
 If location of the user is detected, it will be stored in `Gmpas4Rails.userLocation`
 
-If attempt to localize the user fails, you can set the behavior of your app by defining the following function:
+If attempt to localize the user fails, you can set the behavior of your app by defining the following function 
+gmaps4rails_geolocation_failure(bool).
+
+Here is an example:
 
     function gmaps4rails_geolocation_failure(browser_support) {
       if (browser_support === true)
-        { alert('User refused geolocation'); }
+        { //User refused geolocation
+        }
       else
-        { alert('Geolocation not supported by your browser'); }
+        { //Geolocation not supported by the user's browser
+        }
      }

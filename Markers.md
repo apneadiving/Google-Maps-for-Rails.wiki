@@ -147,19 +147,19 @@ You can customize the pics used by the clusterer by setting the `gmaps_custom_cl
 Here is an example:
 
     function gmaps_custom_clusterer_pic() {
-      var url = "http://gmaps-utility-library.googlecode.com/svn/trunk/markerclusterer/1.0";
+      var url = "http://gmaps-utility-library.googlecode.com/svn/trunk/markerclusterer/1.0/images/";
       return [{
-        url: url + '/images/heart30.png',
+        url: url + 'heart30.png',
         height: 26,
         width: 30,
       },
       {
-        url: url + '/images/heart40.png', 
+        url: url + 'heart40.png', 
         height: 35,
         width: 40,
       },
       {
-        url: url + '/images/heart50.png',
+        url: url + 'heart50.png',
         width: 50,
         height: 44,
       }];

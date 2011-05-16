@@ -6,11 +6,16 @@ Here are the defaults used for the map:
     type:             "ROADMAP",   // HYBRID, ROADMAP, SATELLITE, TERRAIN
     center_latitude : 0,
     center_longitude: 0,
+    disableDefaultUI: false,
+    disableDoubleClickZoom: false,
+    draggable: true,
+    detect_location: false,        // should the browser attempt to use geolocation detection features of HTML5?
+    center_on_user: false,         // centers map on the location detected through the browser
     zoom :            1,           // initial zoom
     maxZoom:       null,           //max zoom level
     minZoom:       null,           //min zoom level   
     auto_adjust :  false,          //adjust the map to the markers if set to true
-    auto_zoom:     true           //comes with auto_adjust. Choose whether or not you want to use an automatic zoom or the one you set in the 'zoom' option.
+    auto_zoom:     true            //comes with auto_adjust. Choose whether or not you want to use an automatic zoom or the one you set in the 'zoom' option.
     bounds:  []                    //adjust map to these limits. Should be [{"lat": , "lng": }, {"lat": , "lng": } ...]
 
 The Google map will be embedded in the following html:
@@ -28,3 +33,16 @@ Pass any option you want this way:
               ... #add here data you want to display
               })
      %> 
+
+## Some details about detect_location
+
+If location of the user is detected, it will be stored in `Gmpas4Rails.userLocation`
+
+If attempt to localize the user fails, you can set the behavior of your app by defining the following function:
+
+    function gmaps4rails_geolocation_failure(browser_support) {
+      if (browser_support === true)
+        { alert('User refused geolocation'); }
+      else
+        { alert('Geolocation not supported by your browser'); }
+     }

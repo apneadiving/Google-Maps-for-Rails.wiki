@@ -1,7 +1,10 @@
 ###0.8.5
+* attributes now called with `send` to ensure compatibility with MongoidGeo (provided by oli-g)
+
+###0.8.5
 * added map options: `disableDefaultUI`, `disableDoubleClickZoom`, `draggable`
 
-* added geoloc of user: `detect_location`, `center_on_user``
+* added geoloc of user: `detect_location`, `center_on_user` (provided by jmcopeland)
 
 * added marker options: `anchor`, and clusterer icons customization: `custom_cluster_pictures`
 

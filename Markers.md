@@ -15,6 +15,7 @@ Or:
 
 ### Info windows 
 
+#### Standard infowindows
 To add an infowindow (visible when you click a marker), add this method in your model:
 
         def gmaps4rails_infowindow
@@ -26,6 +27,42 @@ The infowindow can contain whatever you want. Example:
         def gmaps4rails_infowindow
           "<img src=\"#{self.picture}\"> #{self.name}"
         end
+
+#### Custom infowindows
+
+Gmaps4rails now supports the `InfoBox` plugin you see [here](http://code.google.com/p/google-maps-utility-library-v3/wiki/Libraries).
+
+Here are the steps to reproduce the example in the source.
+
+1. create your css class for the infobox (it's a div)
+
+    .yellow { border: 1px solid black; margin-top: 8px; background: yellow; padding: 5px; }
+
+2. Pass the options the plugin provides to gmaps4rails:
+
+    function gmaps4rails_infobox(boxText) {
+      return {
+             content: boxText
+            ,disableAutoPan: false
+            ,maxWidth: 0
+            ,pixelOffset: new google.maps.Size(-140, 0)
+            ,zIndex: null
+            ,boxStyle: { 
+              background: "url('http://google-maps-utility-library-v3.googlecode.com/svn/tags/infobox/1.1.5/examples/tipbox.gif') no-repeat"
+              ,opacity: 0.75
+              ,width: "280px"
+               }
+            ,closeBoxMargin: "10px 2px 2px 2px"
+            ,closeBoxURL: "http://www.google.com/intl/en_us/mapfiles/close.gif"
+            ,infoBoxClearance: new google.maps.Size(1, 1)
+            ,isHidden: false
+            ,pane: "floatPane"
+            ,enableEventPropagation: false
+     }};
+
+3. call `gmaps4rails`
+
+    <%= gmaps("markers" => {"data" => @json, "options" => {"custom_infowindow_class" => "yellow" } }) %> 
 
 ### Add a title to your marker
 

@@ -36,12 +36,12 @@ Here are the steps to reproduce the example in the source.
 
 1. create your css class for the infobox (it's a div)
 
-    .yellow { border: 1px solid black; margin-top: 8px; background: yellow; padding: 5px; }
+         .yellow { border: 1px solid black; margin-top: 8px; background: yellow; padding: 5px; }
 
 2. Pass the options the plugin provides to gmaps4rails:
 
-    function gmaps4rails_infobox(boxText) {
-      return {
+         function gmaps4rails_infobox(boxText) {
+          return {
              content: boxText
             ,disableAutoPan: false
             ,maxWidth: 0
@@ -58,11 +58,11 @@ Here are the steps to reproduce the example in the source.
             ,isHidden: false
             ,pane: "floatPane"
             ,enableEventPropagation: false
-     }};
+         }};
 
 3. call `gmaps4rails`
 
-    <%= gmaps("markers" => {"data" => @json, "options" => {"custom_infowindow_class" => "yellow" } }) %> 
+        <%= gmaps("markers" => {"data" => @json, "options" => {"custom_infowindow_class" => "yellow" } }) %> 
 
 ### Add a title to your marker
 

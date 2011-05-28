@@ -1,4 +1,11 @@
-###0.8.5
+###0.8.7
+* corrected error handling in validation when address provided is blank
+
+* added custom infowindows
+
+* added draggable option to markers (provided by przemad)
+
+###0.8.6
 * attributes now called with `send` to ensure compatibility with MongoidGeo (provided by oli-g)
 
 ###0.8.5

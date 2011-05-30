@@ -29,7 +29,7 @@ The Google map will be embedded in the following html:
 Pass any option you want this way:
 
     <%= gmaps({
-              "map_options" => {"map_container_id" => "connections_map_container", "auto_adjust" => "true", "bounds" => '[{"lat": 0, "lng": 0 }, {"lat": 80 , "lng": 100 }]'},
+              "map_options" => {"container_id" => "connections_map_container", "auto_adjust" => "true", "bounds" => '[{"lat": 0, "lng": 0 }, {"lat": 80 , "lng": 100 }]'},
               ... #add here data you want to display
               })
      %> 

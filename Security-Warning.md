@@ -25,5 +25,11 @@ You can filter the variables as you like, that's really your choice.
 The quickest way to get rid of this problem is the following:
 
      def gmaps4rails_infowindow
-       ERB::Util.html_escape "#{summary}"
+        "<h1>It's user's summary: #{ERB::Util.html_escape summary}</h1>"
+     end
+
+Or:
+
+     def gmaps4rails_infowindow
+        "<h1>It's user's summary: #{ERB::Util.json_escape summary}</h1>"
      end

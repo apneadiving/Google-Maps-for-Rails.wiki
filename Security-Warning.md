@@ -1,4 +1,4 @@
-**Warning
+## Warning
 
 When you use infowindows or lists etc...
 
@@ -18,7 +18,7 @@ The script wil be executed on your page (and the map will fail to display...).
 
 As usual, beware when you trust the user...
 
-** Ok... but what can I do?
+## Ok... but what can I do?
 
 You can filter the variables as you like, that's really your choice.
 

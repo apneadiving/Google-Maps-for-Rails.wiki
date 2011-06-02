@@ -14,7 +14,7 @@ So, if ever you have this in database:
 
       summary = <script type='text/javascript' charset='utf-8'> alert('XSS!!!!');</script>
 
-The script wil be executed on your page (and the map will fail to display...).
+The script wil be executed on your page.
 
 As usual, beware when you trust the user...
 

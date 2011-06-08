@@ -16,7 +16,7 @@ Reference is here: [[http://code.google.com/apis/maps/documentation/javascript/r
 * `avoidHighways`: boolean
 * `avoidTolls`   : boolean
 * `region`       : string	
-* `travelMode`   : string, "DRIVIN", "WALKING" or "BICYCLING"	
+* `travelMode`   : string, "DRIVING", "WALKING" or "BICYCLING"	
 * `unitSystem`   : string, "IMPERIAL" or "METRIC"	
 * `waypoints`	 : Array of strings
 

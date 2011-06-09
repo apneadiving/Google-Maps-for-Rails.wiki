@@ -41,6 +41,19 @@ These are only used if `process_geocoding` is true:
 
 * `normalized_address` : string, you can retrieve directly the address matched by google. Set here in which db column you want it to be saved.
 
+* `language` : string, the language in which the results will be returned (Useful in combination with normalized_adress).
+
+* `callback` : string, if set, this will be called with the most specific result as a parameter. You can then do whatever you want with it. For example: 
+```
+acts_as_gmappable :callback => :save_country
+def save_country(data)
+  data["address_components"].each do |c|
+    if c["types"].include? "country"
+      self.country = c["long_name"]
+    end
+  end
+end
+```
 ### Example
 
 You could do the following:

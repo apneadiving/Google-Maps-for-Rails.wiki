@@ -1,3 +1,6 @@
+###0.8.8
+*  Added callback with full geocoding results and result language customization (thanks to Mircea Pricop)
+
 ###0.8.7
 * corrected error handling in validation when address provided is blank
 

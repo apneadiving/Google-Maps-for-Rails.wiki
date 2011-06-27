@@ -16,4 +16,4 @@
 * [[Miscellaneous]]
 * [[DRY example]]
 * [[Changelog]]
-* [[happy-with-gmaps4rails%3F]]
+* [[happy-with-gmaps4rails?]]

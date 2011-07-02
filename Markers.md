@@ -40,7 +40,7 @@ Here are the steps to reproduce the example in the source.
 
 2. Pass the options the plugin provides to gmaps4rails:
 
-         function gmaps4rails_infobox(boxText) {
+         Gmaps4Rails.infobox = function(boxText) {
           return {
              content: boxText
             ,disableAutoPan: false
@@ -78,9 +78,14 @@ Include this method in your model to customize markers:
 
     def gmaps4rails_marker_picture
      {
-      "picture" => "",
-      "width" => "",
-      "height" => ""
+      "picture" => ,          # string, mandatory
+       "width" =>  ,          # string, mandatory
+       "height" => ,          # string, mandatory
+       "marker_anchor" => ,   # array, facultative
+       "shadow_picture" => ,  # string, facultative
+       "shadow_width" => ,    # string, facultative
+       "shadow_height" => ,   # string, facultative
+       "shadow_anchor" => ,   # string, facultative
      }
     end
 
@@ -90,9 +95,14 @@ Example:
 
     def gmaps4rails_marker_picture
       {
-      "picture" => "http://www.blankdots.com/img/github-32x32.png",
-      "width" => "32",
-      "height" => "32"
+       "picture" => "/images/#{name}.png",
+       "width" => "20",
+       "height" => "20",
+       "marker_anchor" => [ 5, 10],
+       "shadow_picture" => "/images/morgan.png" ,
+       "shadow_width" => "110",
+       "shadow_height" => "110",
+       "shadow_anchor" => [ 5, 10],
       }
     end        
 
@@ -169,8 +179,6 @@ Options for markers are:
 
 * `list_container: null`,  if a string is passed, it will be assumed that it's the id of the `<ul>` in which you want the list of markers to be included. Define `gmaps4rails_sidebar` method in your model to customize what you want to be displayed in each `<li>`
 
-* `anchor: null`,  Anchor position of the marker image. Default is null <=> bottom_center, you can set options: top_left, top_center, top_right, center_left, center, center_right, bottom_right, bottom_center, bottom_left
-
 * `custom_clusterer_pictures`: see help below
 
 These options set default styling for your markers.
@@ -181,11 +189,11 @@ You can pass options this way:
 
 ### Customize 
 
-You can customize the pics used by the clusterer by setting the `gmaps_custom_clusterer_pic` js function in your code.
+You can customize the pics used by the clusterer by setting the `Gmaps4Rails.customClusterer` js function in your code.
 
 Here is an example:
 
-    function gmaps_custom_clusterer_pic() {
+    Gmaps4Rails.customClusterer() {
       var url = "http://gmaps-utility-library.googlecode.com/svn/trunk/markerclusterer/1.0/images/";
       return [{
         url: url + 'heart30.png',

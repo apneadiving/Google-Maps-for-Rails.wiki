@@ -45,11 +45,11 @@ is a shortcut for:
 If location of the user is detected, it will be stored in `Gmpas4Rails.userLocation`
 
 If attempt to localize the user fails, you can set the behavior of your app by defining the following function 
-gmaps4rails_geolocation_failure(bool).
+Gmaps4Rails.geolocationFailure(bool).
 
 Here is an example:
 
-    function gmaps4rails_geolocation_failure(browser_support) {
+    Gmaps4rails.geolocationFailure= function(browser_support) {
       if (browser_support === true)
         { //User refused geolocation
         }

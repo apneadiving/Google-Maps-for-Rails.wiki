@@ -11,7 +11,7 @@ You should at least initialize a map. The minimum you could do is `<%= gmaps({})
 If you want to create a callback called once the map and items are created, include the following code in your view:
 
     <script type="text/javascript" charset="utf-8">
-    function gmaps4rails_callback() {
+    Gmaps4Rails.callback = function() {
        //whatever you want here
     }
     </script>
@@ -20,11 +20,11 @@ If you want to create a callback called once the map and items are created, incl
 
 If you want to replace the current markers with your new ones:
  
-     Gmaps4Rails.replace_markers(your_markers_json_array); //this is a JS function
+     Gmaps4Rails.replaceMarkers(your_markers_json_array); //this is a JS function
 
 If you want to add markers to those already displayed (it doesn't check duplicates):
 
-     Gmaps4Rails.add_markers(your_markers_json_array);     //this is a JS function
+     Gmaps4Rails.addMarkers(your_markers_json_array);     //this is a JS function
 
 ## Others
 

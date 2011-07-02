@@ -5,6 +5,8 @@
 
 *  renamed many js function to respect js conventions (example: `add_markers` => `addMarkers`). Not everything renamed cause of ruby interactions.
 
+* reorganized code
+
 ###0.8.8
 *  Added callback with full geocoding results and result language customization (thanks to Mircea Pricop)
 

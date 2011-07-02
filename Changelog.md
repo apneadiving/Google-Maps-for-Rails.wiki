@@ -1,3 +1,10 @@
+###0.9.0
+*  added jasmine tests (not full coverage yet but most of markers stuff)
+
+*  added shadow and anchor support
+
+*  renamed many js function to respect js conventions (example: `add_markers` => `addMarkers`). Not everything renamed cause of ruby interactions.
+
 ###0.8.8
 *  Added callback with full geocoding results and result language customization (thanks to Mircea Pricop)
 

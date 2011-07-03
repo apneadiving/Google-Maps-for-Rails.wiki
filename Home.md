@@ -15,5 +15,6 @@
 * [[HowTo + Tests]]
 * [[Miscellaneous]]
 * [[DRY example]]
+* [[Marker dragging]]
 * [[Changelog]]
 * [[happy-with-gmaps4rails?]]

@@ -6,8 +6,8 @@ For now I suggest the following: adding this behavior thanks to the `Gmaps4Rails
 
 I'd do as follows:
 
-        <%= gmaps("markers" => {"data" => @json, "options" => { "draggable" => true  } } ) %> 
-        <% content_for :scripts do %>
+    <%= gmaps("markers" => {"data" => @json, "options" => { "draggable" => true  } } ) %> 
+    <% content_for :scripts do %>
 	<script type="text/javascript" charset="utf-8">
 
 	Gmaps4Rails.HandleDragend = function(pos) {
@@ -30,5 +30,5 @@ I'd do as follows:
 	  }
 	};        
 	</script>
-        <% end %>
+    <% end %>
 Any remark is welcome.

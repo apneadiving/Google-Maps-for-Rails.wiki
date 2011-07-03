@@ -1,3 +1,7 @@
+###0.9.1
+
+* namespaced files to avoid conflicts
+
 ###0.9.0
 *  added jasmine tests (not full coverage yet but most of markers stuff)
 

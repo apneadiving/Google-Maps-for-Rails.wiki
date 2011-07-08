@@ -2,6 +2,14 @@
 
 * namespaced files to avoid conflicts
 
+###Work in progress (see playground branch)
+
+* implementing other maps api: openlayers first (then bing etc?)
+
+* readded the generator to copy js and css assets
+
+* `to_gmaps4rails` now accepts a block to allow you to customize the json created
+
 ###0.9.0
 *  added jasmine tests (not full coverage yet but most of markers stuff)
 

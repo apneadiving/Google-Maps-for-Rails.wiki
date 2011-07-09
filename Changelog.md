@@ -6,6 +6,8 @@
 
 * `to_gmaps4rails` now accepts a block to allow you to customize the json created
 
+* changed `json` format: `latitude` is now `lat`, `longitude` is now `lng`
+
 ###0.9.1
 
 * namespaced files to avoid conflicts

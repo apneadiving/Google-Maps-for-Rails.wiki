@@ -37,13 +37,18 @@ No Http Success.
 
 There are 3 implementations of this method:
 
-### Model instance
+### Model instance & Array
 
-After a model instance, it creates the json to use to display one marker.
+It creates the json to use to display your marker(s).
 
-### Array
+It now accepts a block as a parameter so that you can add whatever you want in the json (if you desire to add custom behaviors and information, all data will be gathered then).
 
-After an Array of objects (basically when you do `User.all`), it creates the json for all markers representing the objects of the array.
+Here is an example:
+  
+    User.all.to_gmaps4rails do |user|
+      "\"Data1\": \"#{u.data1}\", \"data2\": \"{u.data2}\""
+    end
+
 
 ### Hash
 

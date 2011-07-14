@@ -46,7 +46,7 @@ It now accepts a block as a parameter so that you can add whatever you want in t
 Here is an example:
   
     User.all.to_gmaps4rails do |user|
-      "\"Data1\": \"#{u.data1}\", \"data2\": \"{u.data2}\""
+      "\"Data1\": \"#{user.data1}\", \"data2\": \"{user.data2}\""
     end
 
 

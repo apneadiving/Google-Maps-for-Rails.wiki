@@ -1,6 +1,6 @@
 ## Which Apis?
 
-Since 0.10.0, you can choose your map API among the following:
+Since 0.10.0, you can choose your map API from the following:
 
 * Google Maps (of course...)
 
@@ -28,5 +28,5 @@ Or:
 
 ## Limitations
 
-Every methods I created for google maps are not implemented in the other APIs.
+Not every method I created for google maps is implemented in the other APIs.
 [See current state of other APIs implementation](https://spreadsheets.google.com/spreadsheet/ccc?key=0AvG8BjhQ7xttdEFKR0JwT1BkbGxFbVQtcFExUGQtbGc&hl=fr)

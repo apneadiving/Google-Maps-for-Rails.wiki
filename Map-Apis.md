@@ -1,4 +1,17 @@
-Since 0.10.0, you can switch map API as follows:
+## Which Apis?
+
+Since 0.10.0, you can choose your map API among the following:
+
+* Google Maps (of course...)
+
+* Openlayers
+
+* Mapquest
+
+* Bing
+
+
+## How to?
 
     <%= gmaps("markers" => {"data" => @json},
          "map_options" =>  { "provider" => "openlayers"}) %> 
@@ -13,7 +26,7 @@ Or:
     <%= gmaps("markers" => {"data" => @json},
          "map_options" => { "zoom" => 5, "provider" => "bing", "provider_key" => BING_KEY, "auto_adjust" => true,"center_on_user" => true }) %> 
 
-## Current State
+## Limitations
 
 Every methods I created for google maps are not implemented in the other APIs.
 [See current state of other APIs implementation](https://spreadsheets.google.com/spreadsheet/ccc?key=0AvG8BjhQ7xttdEFKR0JwT1BkbGxFbVQtcFExUGQtbGc&hl=fr)

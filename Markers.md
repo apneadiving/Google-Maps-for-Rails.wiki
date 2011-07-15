@@ -193,7 +193,7 @@ You can customize the pics used by the clusterer by setting the `Gmaps4Rails.cus
 
 Here is an example:
 
-    Gmaps4Rails.customClusterer() {
+    Gmaps4Rails.customClusterer = function() {
       var url = "http://gmaps-utility-library.googlecode.com/svn/trunk/markerclusterer/1.0/images/";
       return [{
         url: url + 'heart30.png',

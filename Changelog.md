@@ -1,4 +1,8 @@
-###Work in progress (see playground branch)
+###0.10.1
+
+* updated generator
+
+###0.10.0
 
 * implementing other maps api: openlayers first (then bing etc?)
 

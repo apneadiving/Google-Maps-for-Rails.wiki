@@ -5,6 +5,7 @@ This will let you:
 * see how I use it, kind of tutorial then
 * have access to the rspec tests
 
+Another tutorial is hosted here: [[https://github.com/besi/rails-quickies/tree/master/Gmaps4Rails]]
 
 The tests cover:
 

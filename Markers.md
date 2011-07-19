@@ -129,10 +129,10 @@ and call `gmaps4rails` properly:
 If you want to use your own json to initialize the map, create your json with the following attributes
 
         @markers = '[
-                 {"description": "", "title": "", "sidebar": "", "longitude": "", "latitude": "", "picture": "", "width": "", "height": ""},
-                 {"longitude": "", "latitude": "" }
+                 {"description": "", "title": "", "sidebar": "", "lng": "", "lat": "", "picture": "", "width": "", "height": ""},
+                 {"lng": "", "lat": "" }
                 ]'
-Only `latitude` and `longitude` are mandatory. 
+Only `lat` and `lng` are mandatory. (previous to 0.10.x they were `latitude` and `longitude`)
 
 You can customize any single marker with the other attributes: 
 

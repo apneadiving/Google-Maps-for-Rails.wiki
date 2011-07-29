@@ -36,11 +36,11 @@ Indeed, I did a benchmark with 1000 objects:
 
 
     Benchmark.bm do |x|
-       x.report("custom method:")   { User.all.to_gmaps4rails2 }
-       x.report("builtin json:")   { User.all.to_gmaps4rails }
+       x.report("builtin json:")   { User.all.to_gmaps4rails2 }
+       x.report("custom_method:")   { User.all.to_gmaps4rails }
     end
                       user     system      total        real
-    custom method:  0.780000   0.020000   0.800000 (  0.817267)
-    builtin json:   0.460000   0.020000   0.480000 (  0.502094)
+    builtin json:  0.780000   0.020000   0.800000 (  0.817267)
+    custom method: 0.460000   0.020000   0.480000 (  0.502094)
 
 So I kept my own json creation method.

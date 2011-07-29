@@ -27,3 +27,20 @@ from being included if you set `enable_js` to `false` as a third argument.
          enable_js  = false %>
      <%= gmaps( data_hash, enable_css, enable_js)          %>
      <%= gmaps4rails( markers_json, enable_css, enable_js) %>
+
+## Json creation
+
+You could see in the code that I'm almost recreating the wheel, rewriting some kind of `to_json` method.
+
+Indeed, I did a benchmark with 1000 objects:
+
+
+    Benchmark.bm do |x|
+       x.report("custom method:")   { User.all.to_gmaps4rails2 }
+       x.report("builtin json:")   { User.all.to_gmaps4rails }
+    end
+                      user     system      total        real
+    custom method:  0.780000   0.020000   0.800000 (  0.817267)
+    builtin json:   0.460000   0.020000   0.480000 (  0.502094)
+
+So I kept my own json creation method.

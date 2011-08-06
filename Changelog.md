@@ -1,4 +1,10 @@
-###0.10.1
+###To Be Released
+
+* corrected css
+
+* added functionality to add libraries to the script loading googlemaps api (useful if you need `places` for instance)
+
+###0.10.2
 
 * corrected generator... sorry
 

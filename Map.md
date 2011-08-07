@@ -7,14 +7,15 @@ Here are the defaults used for the map:
     center_latitude : 0,
     center_longitude: 0,
     disableDefaultUI: false,
-    disableDoubleClickZoom: false,
+    disableDoubleClickZoom: false,    
     draggable: true,
+    mapTypeControl:  null,        // display the map type dropdown, unless set to false it will be displayed
     detect_location: false,        // should the browser attempt to use geolocation detection features of HTML5?
     center_on_user: false,         // centers map on the location detected through the browser
     zoom :            1,           // initial zoom
     maxZoom:       null,           //max zoom level
     minZoom:       null,           //min zoom level   
-    auto_adjust:   true,          //adjust the map to the markers if set to true
+    auto_adjust:   true,           //adjust the map to the markers if set to true
     auto_zoom:     true            //comes with auto_adjust. Choose whether or not you want to use an automatic zoom or the one you set in the 'zoom' option.
     bounds:  []                    //adjust map to these limits. Should be [{"lat": , "lng": }, {"lat": , "lng": } ...]
 
@@ -39,6 +40,12 @@ is a shortcut for:
 
     <%= gmaps("map_options" => { "detect_location" => true, "center_on_user" => true, "zoom" => 6},"markers" => { "data" => @json }) %>
 
+Some of the [options provided by the Google Maps API ](http://code.google.com/apis/maps/documentation/javascript/reference.html#MapOptions)
+ can't be set via the `gmaps` helper. In these cases you can set them in the `gmaps4rails_callback()` callback (is there a better way?):
+
+    function gmaps4rails_callback() {
+        Gmaps4Rails.map.setOptions({streetViewControl:false});
+    }
 
 ## Some details about detect_location
 

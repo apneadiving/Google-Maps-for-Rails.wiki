@@ -35,7 +35,7 @@ Pass any option you want this way:
               })
      %> 
 
-Note that <%= gmaps4rails(@json) %>
+Note that `<%= gmaps4rails(@json) %>`
 is a shortcut for:
 
     <%= gmaps("map_options" => { "detect_location" => true, "center_on_user" => true, "zoom" => 6},"markers" => { "data" => @json }) %>

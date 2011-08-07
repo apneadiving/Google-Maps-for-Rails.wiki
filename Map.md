@@ -41,7 +41,7 @@ is a shortcut for:
     <%= gmaps("map_options" => { "detect_location" => true, "center_on_user" => true, "zoom" => 6},"markers" => { "data" => @json }) %>
 
 Some of the [options provided by the Google Maps API ](http://code.google.com/apis/maps/documentation/javascript/reference.html#MapOptions)
- can't be set via the `gmaps` helper. In these cases you can set them in the `gmaps4rails_callback()` callback (is there a better way?):
+ can't be set via the `gmaps()` helper. For these cases you can set them in JavaScript via the `gmaps4rails_callback()` callback (is there a better way?):
 
     function gmaps4rails_callback() {
         Gmaps4Rails.map.setOptions({streetViewControl:false});

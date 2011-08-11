@@ -3,9 +3,9 @@
 Valid json to provide should be like:
 
     @circles_json = '[
-     {"longitude": -122.214897, "latitude": 37.772323, "radius": 1000000},
+     {"lng": -122.214897, "lat": 37.772323, "radius": 1000000},
      //you can add whatever customization within the hash
-     {"longitude": 122.214897, "latitude": 37.772323, "radius": 1000000, "strokeColor": "#FF0000"}
+     {"lng": 122.214897, "lat": 37.772323, "radius": 1000000, "strokeColor": "#FF0000"}
     ]'
 
 `radius` is in meters.

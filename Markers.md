@@ -165,7 +165,7 @@ Options for markers are:
 
 * `marker_length`
 
-* `do_clustering`, to cluster makers, default to true
+* `do_clustering`, to cluster makers, default to false
 
 * `clusterer_gridSize`, the more the quicker but the less precise, default to 50
 

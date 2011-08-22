@@ -10,7 +10,7 @@ Since 0.10.0, you can choose your map API from the following:
 
 * Bing
 
-* [tell me what map provider you use](http://micropoll.com/t/KEwOvZCIPK)
+* [tell me what map provider you use](http://t.co/cnooUOQ)
 
 ## How to?
 

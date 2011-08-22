@@ -1,3 +1,4 @@
+* [[happy-with-gmaps4rails?]]
 * [[Map-Apis]]
 
 * [[Security Warning]]
@@ -19,4 +20,3 @@
 * [[DRY example]]
 * [[Marker dragging]]
 * [[Changelog]]
-* [[happy-with-gmaps4rails?]]

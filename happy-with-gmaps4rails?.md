@@ -6,4 +6,4 @@ If you find this gem helpful and you want to thank, consider one or all the foll
 
 * [Recommend me on Working with Rails](http://workingwithrails.com/recommendation/new/person/21864-benjamin-roth)
 
-* [tell me what map provider you use](http://micropoll.com/t/KEwOvZCIPK)
+* [tell me what map provider you use](http://t.co/cnooUOQ)

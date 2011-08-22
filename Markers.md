@@ -86,7 +86,7 @@ Include this method in your model to customize markers:
        "shadow_width" => ,    # string, facultative
        "shadow_height" => ,   # string, facultative
        "shadow_anchor" => ,   # string, facultative
-       "rich_marker" =>   ,   # html, see doc [here](http://google-maps-utility-library-v3.googlecode.com/svn/trunk/richmarker/docs/reference.html) 
+       "rich_marker" =>   ,   # html. Beware, incompatible with clusterer. See doc here: http://google-maps-utility-library-v3.googlecode.com/svn/trunk/richmarker/docs/reference.html 
      }
     end
 

@@ -20,4 +20,5 @@
 * [[DRY example]]
 * [[Marker dragging]]
 * [[What about Rails 2.x ?]]
+* [[Mongoïd]]
 * [[Changelog]]

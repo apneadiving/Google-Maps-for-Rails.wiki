@@ -1,5 +1,8 @@
-###To Be Released
+To be released:
 
+* Rich Markers added
+
+###0.11.0
 * corrected css
 
 * added functionality to add libraries to the script loading googlemaps api (useful if you need `places` for instance)

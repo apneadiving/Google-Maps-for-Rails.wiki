@@ -43,6 +43,20 @@ is a shortcut for:
 Some of the [options provided by the Google Maps API ](http://code.google.com/apis/maps/documentation/javascript/reference.html#MapOptions)
  can't be set via the `gmaps()` helper. For these cases you can interact with the map in JavaScript via the `Gmaps4Rails.callback` function.
 
+## Loading other Google APIs
+
+The `gmaps` helpers load the google maps api:
+    
+    <script type="text/javascript" src="http://maps.google.com/maps/api/js?sensor=false&amp;libraries=geometry"></script>
+
+If you want to load additional apis (such as `places`), simply pass them in the hash:
+
+    <%= gmaps({
+              "map_options" => {"libraries" => ["places"] },
+              ... #add here data you want to display
+              })
+     %> 
+
 ## Some details about detect_location
 
 If location of the user is detected, it will be stored in `Gmpas4Rails.userLocation`

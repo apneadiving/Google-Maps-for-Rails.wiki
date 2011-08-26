@@ -1,5 +1,15 @@
 To be released:
 
+* js rewritten in OOP to easily enable multimap display
+
+* helper rewritten wit better api for js/css handling
+
+* gem uses hash with indifferent access
+
+* kml support for google maps
+
+###0.11.1
+
 * Rich Markers added
 
 ###0.11.0

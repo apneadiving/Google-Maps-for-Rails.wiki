@@ -39,3 +39,5 @@ Not every method I created for google maps is implemented in the other APIs.
 For Infowindows, you can have `description` which is raw text or `htmlContent`:
 
     <%= gmaps("markers" => {"data" => @json, "options" => {"infobox" => "htmlContent" } }) %> 
+
+For Map type, you have the choice among:  aerial, auto, birdseye, collinsBart, mercator, ordnanceSurvey and road (default).

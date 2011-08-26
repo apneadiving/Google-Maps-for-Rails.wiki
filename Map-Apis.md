@@ -31,3 +31,11 @@ Or:
 
 Not every method I created for google maps is implemented in the other APIs.
 [See current state of other APIs implementation](https://spreadsheets.google.com/spreadsheet/ccc?key=0AvG8BjhQ7xttdEFKR0JwT1BkbGxFbVQtcFExUGQtbGc&hl=fr)
+
+## Special options
+
+### Bing
+
+For Infowindows, you can have `description` which is raw text or `htmlContent`:
+
+    <%= gmaps("markers" => {"data" => @json, "options" => {"infobox" => "htmlContent" } }) %> 

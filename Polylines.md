@@ -44,7 +44,7 @@ Simply pass options you want to override in a hash.
 
 ## Display data from Gmaps4rails.direction
 
-<%# @traj = User.destination({"from" => "Nice", "to" => "Paris"}, {"language" => "fr", "waypoints" => ["Toulon","Toulouse", "Lorient", "Bourges", "Strasbourg", "Namur"] }, "pretty") %>
-<%# @traj.each do |traj| %>
-	<%#= raw traj["polylines"] + "," %>
-<%# end %>
+    <% @traj = User.destination({"from" => "Nice", "to" => "Paris"}, {"language" => "fr", "waypoints" => ["Toulon","Toulouse", "Lorient", "Bourges", "Strasbourg", "Namur"] }, "pretty") %>
+    <% @traj.each do |traj| %>
+	<%= raw traj["polylines"] + "," %>
+    <% end %>

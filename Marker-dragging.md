@@ -25,8 +25,7 @@ I'd do as follows:
 
 	Gmaps4Rails.callback = function() {
 	  for (var i = 0; i <  this.markers.length; ++i) {
-	     var currentMarker = Gmaps4Rails.markers[i].serviceObject;
-	     google.maps.event.addListener(currentMarker, 'dragend', function() { Gmaps4Rails.HandleDragend(currentMarker.getPosition()) });
+	     google.maps.event.addListener(Gmaps4Rails.markers[i].serviceObject, 'dragend', function() { Gmaps4Rails.HandleDragend(this.getPosition()) });
 	  }
 	};        
 	</script>

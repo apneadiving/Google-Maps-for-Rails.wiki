@@ -59,7 +59,7 @@ If you want to load additional apis (such as `places`), simply pass them in the 
 
 ## Some details about detect_location
 
-If location of the user is detected, it will be stored in `Gmpas4Rails.userLocation`
+If location of the user is detected, it will be stored in `Gmaps4Rails.userLocation`
 
 If attempt to localize the user fails, you can set the behavior of your app by defining the following function 
 Gmaps4Rails.geolocationFailure(bool).

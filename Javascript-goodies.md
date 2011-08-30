@@ -38,8 +38,6 @@ If you want to add markers to those already displayed (it doesn't check duplicat
 
 Notice that you can use all javascript functions written in the js files directly. I hope the files have enough comments to make everything clear.
 
-
-***
 #Marker Dragging
 
 Marker dragging is a recurrent question.

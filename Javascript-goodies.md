@@ -73,3 +73,21 @@ I'd do as follows:
 	</script>
     <% end %>
 Any remark is welcome.
+
+# Some details about detect_location
+
+If location of the user is detected, it will be stored in `Gmaps.map.userLocation`
+
+If attempt to localize the user fails, you can set the behavior of your app by defining the following function 
+Gmaps.map.geolocationFailure(bool).
+
+Here is an example:
+
+    Gmaps.map.geolocationFailure= function(browser_support) {
+      if (browser_support === true)
+        { //User refused geolocation
+        }
+      else
+        { //Geolocation not supported by the user's browser
+        }
+     }

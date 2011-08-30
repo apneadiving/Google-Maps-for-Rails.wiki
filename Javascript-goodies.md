@@ -8,7 +8,7 @@ From v1.0.0:
 
 * all javascript map objects relative are stored in the `Gmaps` object. To access these, simply type: `Gmaps.the_map_id`. By default, it's `Gmaps.map`
 
-
+***
 # Multiple maps
 
 Before v1.0.0, adding multiple maps on a single page was a pain and adding maps from different providers was impossible.

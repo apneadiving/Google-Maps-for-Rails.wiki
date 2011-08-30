@@ -1,4 +1,6 @@
 ###1.0.0
+WARNING: BACKWARD INCOMPATIBILITY REGARDING JS CODE. See wiki
+
 * js rewritten in OOP to easily enable multimap display
 
 * helper rewritten wit better api for js/css handling

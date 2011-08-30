@@ -4,7 +4,7 @@
 * [[Security Warning]]
 * [[Screencasts]]
 
-### View Level
+### View Layer
 * [[View helper]]
 * [[Map]]
 * [[Markers]]

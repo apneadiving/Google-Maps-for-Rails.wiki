@@ -85,34 +85,36 @@ Notice that you can use all javascript functions written in the js files directl
 
 ***
 
-# Marker Dragging
+Marker dragging is a recurrent question.
 
-Gmaps4rails allows you to update your map on the fly.
+I can't see now how to code a clever and generic solution.
 
-Check here the valid json format you should provide: [[https://github.com/apneadiving/Google-Maps-for-Rails/wiki/Control-what-I-display]]
+For now I suggest the following: adding this behavior thanks to the `callback` function.
 
-## Callback
+I'd do as follows:
 
-If you want to create a callback called once the map and items are created, include the following code in your view:
+    <%= gmaps("markers" => {"data" => @json, "options" => { "draggable" => true  } } ) %> 
+    <% content_for :scripts do %>
+	<script type="text/javascript" charset="utf-8">
 
-    <script type="text/javascript" charset="utf-8">
-    Gmaps.map.callback = function() {
-       //whatever you want here
-    }
-    </script>
+	Gmaps.map.HandleDragend = function(pos) {
+	  var geocoder = new google.maps.Geocoder();
+	  geocoder.geocode({
+	    latLng: pos
+	  }, function(responses) {
+	    if (responses && responses.length > 0) {
+	      alert(responses[0].formatted_address);
+	    } else {
+	    alert('Cannot determine address at this location.');
+	    }
+	  });
+	};
 
-## Markers
-
-If you want to replace the current markers with your new ones:
- 
-     Gmaps.map.replaceMarkers(your_markers_json_array); //this is a JS function
-
-If you want to add markers to those already displayed (it doesn't check duplicates):
-
-     Gmaps.map.addMarkers(your_markers_json_array);     //this is a JS function
-
-## Others
-
-You can generate javascript to update your map the same way it's used to create it. Simply use the `to_gmaps4rails` method after your hash of variables to display as described here: [[https://github.com/apneadiving/Google-Maps-for-Rails/wiki/Methods]]
-
-Notice that you can use all javascript functions written in the js files directly. I hope the files have enough comments to make everything clear.
+	Gmaps.map.callback = function() {
+	  for (var i = 0; i <  this.markers.length; ++i) {
+	     google.maps.event.addListener(Gmaps4Rails.markers[i].serviceObject, 'dragend', function() { Gmaps.map.HandleDragend(this.getPosition()) });
+	  }
+	};        
+	</script>
+    <% end %>
+Any remark is welcome.

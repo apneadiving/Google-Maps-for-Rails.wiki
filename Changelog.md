@@ -1,5 +1,4 @@
-To be released:
-
+###1.0.0
 * js rewritten in OOP to easily enable multimap display
 
 * helper rewritten wit better api for js/css handling
@@ -7,6 +6,8 @@ To be released:
 * gem uses hash with indifferent access
 
 * kml support for google maps
+
+* fixed bug in `addMarkers`
 
 ###0.11.1
 

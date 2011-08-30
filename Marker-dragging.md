@@ -2,7 +2,7 @@ Marker dragging is a recurrent question.
 
 I can't see now how to code a clever and generic solution.
 
-For now I suggest the following: adding this behavior thanks to the `Gmaps4Rails.callback` function.
+For now I suggest the following: adding this behavior thanks to the `callback` function.
 
 I'd do as follows:
 
@@ -10,7 +10,7 @@ I'd do as follows:
     <% content_for :scripts do %>
 	<script type="text/javascript" charset="utf-8">
 
-	Gmaps4Rails.HandleDragend = function(pos) {
+	Gmaps.map.HandleDragend = function(pos) {
 	  var geocoder = new google.maps.Geocoder();
 	  geocoder.geocode({
 	    latLng: pos
@@ -23,9 +23,9 @@ I'd do as follows:
 	  });
 	};
 
-	Gmaps4Rails.callback = function() {
+	Gmaps.map.callback = function() {
 	  for (var i = 0; i <  this.markers.length; ++i) {
-	     google.maps.event.addListener(Gmaps4Rails.markers[i].serviceObject, 'dragend', function() { Gmaps4Rails.HandleDragend(this.getPosition()) });
+	     google.maps.event.addListener(Gmaps4Rails.markers[i].serviceObject, 'dragend', function() { Gmaps.map.HandleDragend(this.getPosition()) });
 	  }
 	};        
 	</script>

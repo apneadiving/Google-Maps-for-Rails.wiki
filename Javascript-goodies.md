@@ -1,3 +1,8 @@
+Keep in mind the gem's conventions:
+
+* when you don't pass any `id` in the  `map_options`, the map's id will be `map`
+
+* all javascript objects relative to maps are stored in the `Gmaps` object. To access these, simply type: `Gmaps.the_map_id`. So by default, it's `Gmaps.map`
 
 ***
 # Multiple maps
@@ -24,14 +29,6 @@ This results in:
     <%= gmaps(:markers     => @json2 },
               :map_options => { :id => "second_map", :center_on_user => true, :zoom => 5 },
               :scripts     => :none ) %>
-
-Keep in mind the gem's conventions:
-
-* when you don't pass any `id` in the  `map_options`, the map's id will be `map`
-
-* all javascript objects relative to maps are stored in the `Gmaps` object. To access these, simply type: `Gmaps.the_map_id`. So by default, it's `Gmaps.map`
-
-This is especially helpful for callbacks or customization.
 
 ### Adding map from different map providers:
 

@@ -40,7 +40,7 @@ Here are the steps to reproduce the example in the source.
 
 2. Pass the options the plugin provides to gmaps4rails:
 
-         Gmaps4Rails.infobox = function(boxText) {
+         Gmaps4.map.infobox = function(boxText) {
           return {
              content: boxText
             ,disableAutoPan: false
@@ -193,11 +193,11 @@ You can pass options this way:
 
 ### Customize 
 
-You can customize the pics used by the clusterer by setting the `Gmaps4Rails.customClusterer` js function in your code.
+You can customize the pics used by the clusterer by setting the `Gmaps.map.customClusterer` js function in your code.
 
 Here is an example:
 
-    Gmaps4Rails.customClusterer = function() {
+    Gmaps.map.customClusterer = function() {
       var url = "http://gmaps-utility-library.googlecode.com/svn/trunk/markerclusterer/1.0/images/";
       return [{
         url: url + 'heart30.png',

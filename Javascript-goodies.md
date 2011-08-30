@@ -4,9 +4,10 @@ Keep in mind the gem's conventions:
 
 From v1.0.0:
 
-* when you don't pass any `id` in the  `map_options`, the map's id will be `map`
+* One map object is instantiated per map displayed. All these objects are independant.
 
-* all javascript objects relative to maps are stored in the `Gmaps` object. To access these, simply type: `Gmaps.the_map_id`. By default, it's `Gmaps.map`
+* all javascript map objects relative are stored in the `Gmaps` object. To access these, simply type: `Gmaps.the_map_id`. By default, it's `Gmaps.map`
+
 
 # Multiple maps
 

@@ -6,7 +6,7 @@
 
 ### View Layer
 * [[View helper]]
-* [[Map]]
+* [[(Multiple) Maps]]
 * [[Markers]]
 * [[Circles]]
 * [[Polygons]]

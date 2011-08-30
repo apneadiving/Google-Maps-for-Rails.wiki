@@ -43,7 +43,50 @@ is a shortcut for:
 Some of the [options provided by the Google Maps API ](http://code.google.com/apis/maps/documentation/javascript/reference.html#MapOptions)
  can't be set via the `gmaps()` helper. For these cases you can interact with the map in JavaScript via the `Gmaps.map.callback` function.
 
-## Loading other Google APIs
+# Multiple maps
+
+Before v1.0.0, adding multiple maps on a single page was a pain and adding maps from different providers was impossible.
+
+This has now been fixed even though the initial API slightly changed.
+
+There are few cases to distinguish, relative to the proper js files inclusion.
+
+## Default implementation
+
+### Same Map API
+Displaying a second map on the same page involves natural constraints:
+
+* passing a different `id` to the second map
+
+* telling explicitly that the js files shouldn't be loaded twice
+
+This results in:
+
+    <%= gmaps(:markers     => {:data => @json1 },
+              :map_options => { :auto_adjust => true },
+              :last_map    => false) %>
+    <%= gmaps(:markers     => @json2 },
+              :map_options => { :id => "second_map", :center_on_user => true, :zoom => 5 },
+              :scripts     => :none ) %>
+
+### Adding map from different map providers:
+
+This involves two constraints:
+
+* having a different `id` for the second map
+
+* loading the necessary js
+
+This results in:
+
+    <%= gmaps(:markers     => {:data => @json1 },
+              :map_options => { :auto_adjust => true },
+              :last_map    => false) %>
+    <%= gmaps(:markers     => @json2 },
+              :map_options => { :id => "second_map", :provider => "openlayers" },
+              :scripts     => :api) %>
+
+# Loading other Google APIs
 
 The `gmaps` helpers load the google maps api:
     
@@ -57,20 +100,3 @@ If you want to load additional apis (such as `places`), simply pass them in the 
               })
      %> 
 
-## Some details about detect_location
-
-If location of the user is detected, it will be stored in `Gmaps.map.userLocation`
-
-If attempt to localize the user fails, you can set the behavior of your app by defining the following function 
-Gmaps.map.geolocationFailure(bool).
-
-Here is an example:
-
-    Gmaps.map.geolocationFailure= function(browser_support) {
-      if (browser_support === true)
-        { //User refused geolocation
-        }
-      else
-        { //Geolocation not supported by the user's browser
-        }
-     }

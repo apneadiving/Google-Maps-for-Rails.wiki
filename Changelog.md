@@ -1,3 +1,6 @@
+###1.0.1
+* js a bit lighter
+
 ###1.0.0
 WARNING: BACKWARD INCOMPATIBILITY REGARDING JS CODE. See wiki
 

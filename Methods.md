@@ -56,9 +56,6 @@ After a Hash, it creates the javascript for a view. So use it within `<script>`.
 
 The Hash format should look like the one you see in [[https://github.com/apneadiving/Google-Maps-for-Rails/wiki/Display-All!]].
 
-By default, this function doesn't reset your current map.
-
-If you want to create or reset your map, type this : `<%=raw assets_hash.to_gmaps4rails(true) %>`
 
 ## Destination function
 

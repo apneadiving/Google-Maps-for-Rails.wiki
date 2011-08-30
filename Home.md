@@ -1,9 +1,11 @@
+###General
 * [[happy with gmaps4rails?]]
 * [[Map-Apis]]
-
 * [[Security Warning]]
 * [[Screencasts]]
 
+### View Level
+* [[View helper]]
 * [[Map]]
 * [[Markers]]
 * [[Circles]]
@@ -13,13 +15,18 @@
 * [[Kml]]
 * [[Display Everything!]]
 
+####JS / Ajax
+* [[Javascript goodies]]
+
+### Model Layer
 * [[Methods]]
 * [[Model Customization]]
-* [[Javascript goodies]]
-* [[HowTo + Tests]]
-* [[View helper]]
 * [[DRY example]]
-* [[What about Rails 2.x ?]]
+
+####Tips
 * [[Mongoïd]]
+* [[What about Rails 2.x ?]]
+* [[HowTo + Tests]]
 * [[Miscellaneous]]
+
 * [[Changelog]]

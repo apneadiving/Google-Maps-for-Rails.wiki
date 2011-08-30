@@ -6,7 +6,7 @@ From v1.0.0:
 
 * One map object is instantiated per map displayed. All these objects are independant.
 
-* all javascript map objects relative are stored in the `Gmaps` object. To access these, simply type: `Gmaps.the_map_id`. By default, it's `Gmaps.map`
+* all javascript map objects are stored in the `Gmaps` object. To access these, simply type: `Gmaps.the_map_id`. By default, it's `Gmaps.map`
 
 ***
 # Multiple maps

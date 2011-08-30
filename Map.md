@@ -66,7 +66,7 @@ Gmaps4Rails.geolocationFailure(bool).
 
 Here is an example:
 
-    Gmaps4rails.geolocationFailure= function(browser_support) {
+    Gmaps.map.geolocationFailure= function(browser_support) {
       if (browser_support === true)
         { //User refused geolocation
         }

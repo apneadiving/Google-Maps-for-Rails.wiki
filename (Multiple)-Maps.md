@@ -21,8 +21,8 @@ Here are the defaults used for the map:
 
 The Google map will be embedded in the following html:
    
-    <div id="map_container"> 
-      <div id="map"></div> 
+    <div class="map_container"> 
+      <div id="map" class="gmaps4rails_map"></div> 
     </div>
 
 ## Customize your map

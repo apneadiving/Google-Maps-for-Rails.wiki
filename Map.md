@@ -2,7 +2,7 @@
 Here are the defaults used for the map:
 
     container_id:        "map_container",
-    id:               "gmaps4rails_map",
+    id:               "map",
     type:             "ROADMAP",   // HYBRID, ROADMAP, SATELLITE, TERRAIN
     center_latitude : 0,
     center_longitude: 0,
@@ -22,7 +22,7 @@ Here are the defaults used for the map:
 The Google map will be embedded in the following html:
    
     <div id="map_container"> 
-      <div id="gmaps4rails_map"></div> 
+      <div id="map"></div> 
     </div>
 
 ## Customize your map
@@ -41,7 +41,7 @@ is a shortcut for:
     <%= gmaps("map_options" => { "detect_location" => true, "center_on_user" => true, "zoom" => 6},"markers" => { "data" => @json }) %>
 
 Some of the [options provided by the Google Maps API ](http://code.google.com/apis/maps/documentation/javascript/reference.html#MapOptions)
- can't be set via the `gmaps()` helper. For these cases you can interact with the map in JavaScript via the `Gmaps4Rails.callback` function.
+ can't be set via the `gmaps()` helper. For these cases you can interact with the map in JavaScript via the `Gmaps.map.callback` function.
 
 ## Loading other Google APIs
 
@@ -59,10 +59,10 @@ If you want to load additional apis (such as `places`), simply pass them in the 
 
 ## Some details about detect_location
 
-If location of the user is detected, it will be stored in `Gmaps4Rails.userLocation`
+If location of the user is detected, it will be stored in `Gmaps.map.userLocation`
 
 If attempt to localize the user fails, you can set the behavior of your app by defining the following function 
-Gmaps4Rails.geolocationFailure(bool).
+Gmaps.map.geolocationFailure(bool).
 
 Here is an example:
 

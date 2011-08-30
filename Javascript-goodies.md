@@ -8,10 +8,6 @@ From v1.0.0:
 
 * all javascript map objects are stored in the `Gmaps` object. To access these, simply type: `Gmaps.the_map_id`. By default, it's `Gmaps.map`
 
-
-
-***
-
 # JS Functions
 
 Gmaps4rails allows you to update your map on the fly.

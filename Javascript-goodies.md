@@ -84,6 +84,7 @@ Notice that you can use all javascript functions written in the js files directl
 
 
 ***
+#Marker Dragging
 
 Marker dragging is a recurrent question.
 

@@ -1,4 +1,4 @@
-## CSS Loading
+## CSS and JS Loading
 
 You can prevent the `gmaps4rails.css` file from being included by passing `false` as a second argument.
 

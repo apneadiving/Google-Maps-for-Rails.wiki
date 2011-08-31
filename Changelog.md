@@ -1,3 +1,8 @@
+###1.0.2
+* changing `container_id` to `container_class` in `map_options`
+
+* added some view tests
+
 ###1.0.1
 * js a bit lighter
 

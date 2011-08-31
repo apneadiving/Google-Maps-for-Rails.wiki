@@ -2,6 +2,7 @@
 * [[happy with gmaps4rails?]]
 * [[Map-Apis]]
 * [[Security Warning]]
+* [[From 0.x.x to 1.x.x]]
 * [[Screencasts]]
 
 ### View Layer

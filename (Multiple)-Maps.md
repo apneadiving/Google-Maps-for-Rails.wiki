@@ -25,6 +25,16 @@ The Google map will be embedded in the following html:
       <div id="map" class="gmaps4rails_map"></div> 
     </div>
 
+You can change html this way:
+
+    <%= gmaps( :map_options => { :container_class => "foo", :id => "bar", :class => "baz" } %>
+
+creating the following html:
+
+    <div class="foo"> 
+      <div id="bar" class="baz"></div> 
+    </div>
+
 ## Customize your map
 
 Pass any option you want this way:

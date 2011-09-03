@@ -11,7 +11,7 @@ The following default config will be assumed:
 
 * `:validation => true` : if the position of the address provided isn't found by google, an error will be displayed
 
-* `:lat => "latitude"`, `:lng => "longitude"` :  latitude and longitude will be saved in the tables `latitude` and `longitude`
+* `:lat => "latitude"`, `:lng => "longitude"` :  latitude and longitude will be saved in the columns `latitude` and `longitude`
 
 * `:check_process => true`, `:checker => "gmaps"` : the status of the geocode, will be checked in a method or in db column boolean called `gmaps`
 

@@ -72,10 +72,10 @@ Displaying a second map on the same page involves natural constraints:
 
 This results in:
 
-    <%= gmaps(:markers     => {:data => @json1 },
+    <%= gmaps(:markers     => { :data => @json1 },
               :map_options => { :auto_adjust => true },
               :last_map    => false) %>
-    <%= gmaps(:markers     => @json2 },
+    <%= gmaps(:markers     => { :data => @json2 },
               :map_options => { :id => "second_map", :center_on_user => true, :zoom => 5 },
               :scripts     => :none ) %>
 

@@ -1,3 +1,7 @@
+###to be released
+
+* fix infowindow in openlayers
+
 ### 1.1.0
  * rewrote js with coffeescript 
  

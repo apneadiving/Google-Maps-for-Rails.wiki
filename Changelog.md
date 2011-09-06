@@ -1,3 +1,11 @@
+### 1.1.0
+ * rewrote js with coffeescript 
+ 
+ * changed default test app to rails 3.1
+ 
+ * adapted assets to Rails 3.0.x and 3.1.x
+
+ * fixed #80 and #81
 ###1.0.2
 * changing `container_id` to `container_class` in `map_options`
 

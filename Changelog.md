@@ -1,3 +1,10 @@
+### 1.1.2
+* augmented test coverage for jasmine
+
+* added `:raw` option for google markers and google map, fixed #76
+
+* corrected bug regarding markers and picture...
+
 ### 1.1.1
 
 * fix infowindow in openlayers

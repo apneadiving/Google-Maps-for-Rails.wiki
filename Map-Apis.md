@@ -34,6 +34,13 @@ Not every method I created for google maps is implemented in the other APIs.
 
 ## Special options
 
+### GoogleMaps
+
+If you lack some options for maps and markers, you can simply pass what you need in `:raw`:
+
+    <%= gmaps(:markers => {:data => @json, :options => { :raw => '{ animation: google.maps.Animation.BOUNCE }' } },
+              :map_options => { :raw => '{ disableDefaultUI: true, scrollwheel: false }' } %> 
+
 ### Bing
 
 For Infowindows, you can have `description` which is raw text or `htmlContent`:

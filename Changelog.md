@@ -1,6 +1,10 @@
-###to be released
+### 1.1.1
 
 * fix infowindow in openlayers
+
+* fix bug in richmarker for googlemaps
+
+* fix bug in replaceMarkers
 
 ### 1.1.0
  * rewrote js with coffeescript 

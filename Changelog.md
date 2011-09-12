@@ -1,3 +1,9 @@
+### 1.1.3
+
+* fix bug when no marker provided
+
+* changed generator to copy css in assets for Rails 3.1.x
+
 ### 1.1.2
 * augmented test coverage for jasmine
 

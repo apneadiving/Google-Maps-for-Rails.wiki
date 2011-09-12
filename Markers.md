@@ -40,7 +40,7 @@ Here are the steps to reproduce the example in the source.
 
 2. Pass the options the plugin provides to gmaps4rails:
 
-         Gmaps4.map.infobox = function(boxText) {
+         Gmaps.map.infobox = function(boxText) {
           return {
              content: boxText
             ,disableAutoPan: false

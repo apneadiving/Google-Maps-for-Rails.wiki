@@ -67,7 +67,7 @@ I'd do as follows:
 
 	Gmaps.map.callback = function() {
 	  for (var i = 0; i <  this.markers.length; ++i) {
-	     google.maps.event.addListener(Gmaps4Rails.markers[i].serviceObject, 'dragend', function() { Gmaps.map.HandleDragend(this.getPosition()) });
+	     google.maps.event.addListener(Gmaps.map.markers[i].serviceObject, 'dragend', function() { Gmaps.map.HandleDragend(this.getPosition()) });
 	  }
 	};        
 	</script>

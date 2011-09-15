@@ -41,6 +41,9 @@ If you lack some options for maps and markers, you can simply pass what you need
     <%= gmaps(:markers => {:data => @json, :options => { :raw => '{ animation: google.maps.Animation.BOUNCE }' } },
               :map_options => { :raw => '{ disableDefaultUI: true, scrollwheel: false }' } %> 
 
+Infowindows are stored to allow callback access: `Gmaps.map.markers[0].infowindow`
+
+
 ### Bing
 
 For Infowindows, you can have `description` which is raw text or `htmlContent`:

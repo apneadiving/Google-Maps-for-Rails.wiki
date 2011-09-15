@@ -6,17 +6,17 @@ Valid json should be like:
      //first element of the array, describing the first polyline
      [
      //first element of the polyline can optionally contain customization
-     {"longitude": -80.190262, "latitude": 25.774252, "strokeColor": "#000"},
-     //other hashes simply contain longitude and latitude
-     {"longitude": -66.118292, "latitude": 18.466465},
-     {"longitude": -64.75737, "latitude": 32.321384}
+     {"lng": -80.190262, "lat": 25.774252, "strokeColor": "#000"},
+     //other hashes simply contain longitude and lat
+     {"lng": -66.118292, "lat": 18.466465},
+     {"lng": -64.75737, "lat": 32.321384}
      ],
      //second polyline
      [
      //no customization in the first hash => all defaults will be applied to display this polyline
-     {"longitude":   0, "latitude":   0},
-     {"longitude":  10, "latitude":  10},
-     {"longitude": -10, "latitude": -10}
+     {"lng":   0, "lat":   0},
+     {"lng":  10, "lat":  10},
+     {"lng": -10, "lat": -10}
      ]
     ]
 

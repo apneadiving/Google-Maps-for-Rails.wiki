@@ -1,3 +1,9 @@
+### 1.1.5
+
+* fixed regression of polylines and polygons
+
+* infowindow is now stored to allow callback access (google only)
+
 ### 1.1.3
 
 * fix bug when no marker provided

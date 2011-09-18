@@ -8,7 +8,7 @@ Here is a great DRY piece of code suggested by Mircea Pricop [[https://github.co
       address.blank? || (!lat.blank? && !lng.blank?) 
     end
 
-The columns in his db are, `lat`, `lng`, `address`.
+The columns in his db are, `lat`, `lng`, `address`, `gmaps`.
 
 He uses directly his db column to pass the address to the gem and overwrite the address provided with the one normalized by Google.
 

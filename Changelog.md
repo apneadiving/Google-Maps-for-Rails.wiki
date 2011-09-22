@@ -1,3 +1,15 @@
+### 1.1.7
+
+* fixed generator for Rails 3
+
+* now call a fixed version of google maps to prevent problem to occur again when google makes a release
+
+* some refactoring
+
+### 1.1.6
+
+* changed clusterer library because of google map update
+
 ### 1.1.5
 
 * fixed regression of polylines and polygons

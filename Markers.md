@@ -32,6 +32,9 @@ If you want to use your a partial:
 
         def gmaps4rails_infowindow
           view = ActionView::Base.new(ActionController::Base.view_paths, {})
+          class << view                                    # much hacky but useful
+            include ApplicationHelper
+          end
           processed_view = view.render :partial => "/path_to/my_template", :locals => { :object => self }
           processed_view.gsub(/\n/, '').gsub(/"/, '\"')    #adapt the gsub to what you need
         end 

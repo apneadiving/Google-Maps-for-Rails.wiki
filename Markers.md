@@ -28,6 +28,14 @@ The infowindow can contain whatever you want. Example:
           "<img src=\"#{self.picture}\"> #{self.name}"
         end
 
+If you want to use your a partial:
+
+        def gmaps4rails_infowindow
+          view = ActionView::Base.new(ActionController::Base.view_paths, {})
+          processed_view = view.render :partial => "/path_to/my_template", :locals => { :object => self }
+          processed_view.gsub(/\n/, '').gsub(/"/, '\"')    #adapt the gsub to what you need
+        end 
+
 #### Custom infowindows
 
 Gmaps4rails now supports the `InfoBox` plugin you see [here](http://code.google.com/p/google-maps-utility-library-v3/wiki/Libraries).

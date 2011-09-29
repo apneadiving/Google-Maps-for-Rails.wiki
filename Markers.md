@@ -36,8 +36,8 @@ If you want to use your partials:
         # Step 2: in your controller
         @users = User.all
         @users.each do |user|
-          render_to_string(:partial => '/shared/marker',
-                           :locals => {:source => user}).gsub(/\n/, '').gsub(/"/, '\"')
+          user.gmaps4rails_infowindow = render_to_string(:partial => '/shared/marker',
+                                                         :locals => {:source => user}).gsub(/\n/, '').gsub(/"/, '\"')
         end
         @json = @users.to_gmaps4rails
 

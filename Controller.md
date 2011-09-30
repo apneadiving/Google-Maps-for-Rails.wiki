@@ -22,7 +22,7 @@ Here is an example which speaks for itself:
                       :width   => "32",
                       :height  => "32"
                      })
-      marker.title "i'm the title"
+      marker.title   "i'm the title"
       marker.sidebar "i'm the sidebar"
-      marker.json "\"id\": #{user.id}"
+      marker.json    "\"id\": #{user.id}"
     end

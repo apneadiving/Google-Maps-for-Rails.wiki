@@ -5,6 +5,9 @@
 * [[From 0.x.x to 1.x.x]]
 * [[Screencasts]]
 
+###Controller Layer
+* [[Controller]]
+
 ### View Layer
 * [[View helper]]
 * [[(Multiple) Maps]]

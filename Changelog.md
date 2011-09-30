@@ -1,3 +1,9 @@
+Soon: build infowindow content from partial created client side (mustache, handlebars...)
+
+###1.2.0
+
+* changed `to_gmaps4rails` dsl
+
 ### 1.1.7
 
 * fixed generator for Rails 3

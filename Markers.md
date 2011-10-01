@@ -28,18 +28,8 @@ The infowindow can contain whatever you want. Example:
           "<img src=\"#{self.picture}\"> #{self.name}"
         end
 
-If you want to use your partials:
+If you want to use your partials, see [this section](https://github.com/apneadiving/Google-Maps-for-Rails/wiki/Controller)
         
-        # Step 1: in your model
-        attr_accessor :gmaps4rails_infowindow
-
-        # Step 2: in your controller
-        @users = User.all
-        @users.each do |user|
-          user.gmaps4rails_infowindow = render_to_string(:partial => '/shared/marker',
-                                                         :locals => {:source => user}).gsub(/\n/, '').gsub(/"/, '\"')
-        end
-        @json = @users.to_gmaps4rails
 
 #### Custom infowindows
 

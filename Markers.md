@@ -28,8 +28,15 @@ The infowindow can contain whatever you want. Example:
           "<img src=\"#{self.picture}\"> #{self.name}"
         end
 
-If you want to use your partials, see [this section](https://github.com/apneadiving/Google-Maps-for-Rails/wiki/Controller)
-        
+**If you want to use your partials**, see [this section](https://github.com/apneadiving/Google-Maps-for-Rails/wiki/Controller)
+
+**If you want your infowindows** to be created client side (with stuff like mustache or handlebars).
+
+Create your js function and make it return the `html` you need. It takes one parameter, the `marker_container` containing all information related to the current marker. This function will be evaluated for each marker of the map.
+
+    Gmaps.map.jsTemplate = function(marker_container){
+      return "ok";
+    }
 
 #### Custom infowindows
 

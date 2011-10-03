@@ -36,7 +36,7 @@ Create your js function and make it return the `html` you need. It takes one par
 
     Gmaps.map.jsTemplate = function(marker_container){
       //whatever you need
-      return your_html_variable;
+      return your_html;
     }
 
 #### Custom infowindows

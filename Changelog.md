@@ -1,4 +1,10 @@
-Soon: build infowindow content from partial created client side (mustache, handlebars...)
+### 1.3.0
+
+* enable to infowindows creation client side
+
+* fix #102
+
+* fixed bugs in openlayers
 
 ###1.2.0
 

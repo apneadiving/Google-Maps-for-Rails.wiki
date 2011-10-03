@@ -35,7 +35,8 @@ The infowindow can contain whatever you want. Example:
 Create your js function and make it return the `html` you need. It takes one parameter, the `marker_container` containing all information related to the current marker. This function will be evaluated for each marker of the map.
 
     Gmaps.map.jsTemplate = function(marker_container){
-      return "ok";
+      //whatever you need
+      return your_html_variable;
     }
 
 #### Custom infowindows

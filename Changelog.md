@@ -1,6 +1,6 @@
 ### 1.3.0
 
-* enable to infowindows creation client side
+* enable infowindows creation client side
 
 * fix #102
 

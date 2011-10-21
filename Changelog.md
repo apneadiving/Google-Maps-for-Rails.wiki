@@ -1,3 +1,6 @@
+###1.3.1
+
+* improved memory consumption by 80%. See details [here](https://github.com/apneadiving/Google-Maps-for-Rails/commit/8f48e5c4583bccb2b9c3aa6b0d6d538635c26ec3)
 ### 1.3.0
 
 * enable client side creation of infowindows

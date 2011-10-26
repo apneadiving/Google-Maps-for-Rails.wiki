@@ -43,6 +43,19 @@ If you lack some options for maps and markers, you can simply pass what you need
 
 Infowindows are stored to allow callback access: `Gmaps.map.markers[0].infowindow`
 
+The `gmaps` helpers load the google maps api:
+    
+    <script type="text/javascript" src="http://maps.google.com/maps/api/js?sensor=false&amp;libraries=geometry"></script>
+
+***
+
+If you want to load additional apis (such as `places`), simply pass them in the hash:
+
+    <%= gmaps({
+              "map_options" => {"libraries" => ["places"] },
+              ... #add here data you want to display
+              })
+     %> 
 
 ### Bing
 

@@ -95,18 +95,3 @@ This results in:
     <%= gmaps(:markers     => @json2 },
               :map_options => { :id => "second_map", :provider => "openlayers" },
               :scripts     => :api) %>
-
-# Loading other Google APIs
-
-The `gmaps` helpers load the google maps api:
-    
-    <script type="text/javascript" src="http://maps.google.com/maps/api/js?sensor=false&amp;libraries=geometry"></script>
-
-If you want to load additional apis (such as `places`), simply pass them in the hash:
-
-    <%= gmaps({
-              "map_options" => {"libraries" => ["places"] },
-              ... #add here data you want to display
-              })
-     %> 
-

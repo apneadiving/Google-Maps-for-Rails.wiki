@@ -1,3 +1,7 @@
+###1.3.2
+
+* seamless http/https integration + option added for geocoding. thanks @NARKOZ
+
 ###1.3.1
 
 * improved memory consumption by 80%. See details [here](https://github.com/apneadiving/Google-Maps-for-Rails/commit/8f48e5c4583bccb2b9c3aa6b0d6d538635c26ec3)

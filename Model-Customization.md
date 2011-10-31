@@ -43,6 +43,8 @@ These are only used if `process_geocoding` is true:
 
 * `language` : string, the language in which the results will be returned (Useful in combination with normalized_adress).
 
+* `protocol` : string, "http" by default
+
 * `callback` : string, if set, this will be called with the most specific result as a parameter. You can then do whatever you want with it. For example: 
 ```
 acts_as_gmappable :callback => :save_country

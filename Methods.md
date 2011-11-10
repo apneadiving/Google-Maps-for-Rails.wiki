@@ -54,7 +54,7 @@ Here is an example:
 
 After a Hash, it creates the javascript for a view. So use it within `<script>`. 
 
-The Hash format should look like the one you see in [[https://github.com/apneadiving/Google-Maps-for-Rails/wiki/Display-All!]].
+The Hash format should look like the one you see in [[https://github.com/apneadiving/Google-Maps-for-Rails/wiki/Display-Everything%21]].
 
 
 ## Destination function

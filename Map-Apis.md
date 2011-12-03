@@ -39,7 +39,7 @@ Not every method I created for google maps is implemented in the other APIs.
 If you lack some options for maps and markers, you can simply pass what you need in `:raw`:
 
     <%= gmaps(:markers => {:data => @json, :options => { :raw => '{ animation: google.maps.Animation.BOUNCE }' } },
-              :map_options => { :raw => '{ disableDefaultUI: true, scrollwheel: false }' } %> 
+              :map_options => { :raw => '{ disableDefaultUI: true, scrollwheel: false }' }) %> 
 
 Infowindows are stored to allow callback access: `Gmaps.map.markers[0].infowindow`
 

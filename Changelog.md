@@ -1,3 +1,8 @@
+###1.4.1
+* builtin support for Mongoid
+
+* bug fixed
+
 ###1.4.0
 * Google places api integration
 

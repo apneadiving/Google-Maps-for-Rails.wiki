@@ -31,6 +31,8 @@
 * [[Mongoïd]]
 * [[What about Rails 2.x ?]]
 * [[HowTo + Tests]]
+* [[Proxy Support]]
 * [[Miscellaneous]]
+
 
 * [[Changelog]]

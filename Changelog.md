@@ -1,3 +1,10 @@
+###1.4.0
+* Google places api integration
+
+* Support for Proxy
+
+* much refactoring
+
 ###1.3.2
 
 * seamless http/https integration + option added for geocoding. thanks @NARKOZ

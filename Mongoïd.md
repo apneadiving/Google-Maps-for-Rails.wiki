@@ -1,4 +1,6 @@
-Here is a snippet from [@jmcopeland](https://github.com/jmcopeland), `gmaps4rails` is just an include away:
+From 1.4.1, you'll just need to add `acts_as_gmappable`.
+
+For prior versions of the gem, here is a snippet from [@jmcopeland](https://github.com/jmcopeland), `gmaps4rails` is just an include away:
 
      class Venue
       include Gmaps4rails::ActsAsGmappable

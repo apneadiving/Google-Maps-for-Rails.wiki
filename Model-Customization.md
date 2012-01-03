@@ -19,7 +19,7 @@ The following default config will be assumed:
 
 ### Custom
 
-All or part of these default behaviours can be customized with the following arguments:
+All or part of these default behaviors can be customized with the following arguments:
 
 * `:lat` : string
 
@@ -29,11 +29,11 @@ All or part of these default behaviours can be customized with the following arg
 
 These are only used if `process_geocoding` is true:
 
-* `:check_process` : true/false (if set to false, geocoding will be made at every save/update)
+* `:check_process` : Either a Boolean (most obvious case), Symbol (in this case, it should refer to an instance method's name), or Proc. The rule is: when set to false, geocoding will be made at every save/update.
 
 * `:checker` : string (only if check_process is true), could be a method or a db column boolean
 
-* `:validation` : true/false
+* `:validation` : Either a Boolean (most obvious case), Symbol (in this case, it should refer to an instance method's name), or Proc.
 
 * `:msg` : string, to customize the error message in validation (if activated)
 

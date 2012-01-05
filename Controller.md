@@ -17,7 +17,7 @@ Now, do:
 Or even better:
 
     @json = User.all.to_gmaps4rails do |user, marker|
-      marker.json { :id => user.id, :foo => "bar" }
+      marker.json { :id => user.id, :foo => user.bar }
     end
 
 Here is an example which speaks for itself:

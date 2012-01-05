@@ -10,13 +10,19 @@ Previously, you could just add extra content to the json created:
 Now, do:
 
     @json = User.all.to_gmaps4rails do |user, marker|
-      marker.json "\"id\": #{user.id}"
+      marker.json "\"id\": #{user.id}, \"foo\": #{user.bar}"
+    end
+
+Or even better:
+
+    @json = User.all.to_gmaps4rails do |user, marker|
+      marker.json { :id => user.id, :foo => "bar" }
     end
 
 Here is an example which speaks for itself:
 
     @json = User.all.to_gmaps4rails do |user, marker|
-      marker.infowindow render_to_string(:partial => "/users/my_template", :locals => { :object => user}).gsub(/\n/, '').gsub(/"/, '\"')
+      marker.infowindow render_to_string(:partial => "/users/my_template", :locals => { :object => user})
       marker.picture({
                       :picture => "http://www.blankdots.com/img/github-32x32.png",
                       :width   => "32",
@@ -24,5 +30,5 @@ Here is an example which speaks for itself:
                      })
       marker.title   "i'm the title"
       marker.sidebar "i'm the sidebar"
-      marker.json    "\"id\": #{user.id}"
+      marker.json    { :id => user.id, :foo => "bar" }
     end

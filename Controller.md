@@ -2,6 +2,8 @@ Since 1.2.0, you can pass your maps params almost entirely from controller.
 
 That's really useful when it comes to use partials as infowindows and I extended this to the other features.
 
+**From `1.4.0`, no need to escape characters anymore as Rails `to_json` will do it for you behind the scene.**
+
 Previously, you could just add extra content to the json created:
 
     @json = User.all.to_gmaps4rails do |user, marker|

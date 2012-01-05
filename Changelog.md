@@ -1,3 +1,7 @@
+####1.4.2
+
+* Reusing `ActiveSuppot.onload` to include `acts_as_gmappable`
+
 ###1.4.1
 * builtin support for Mongoid
 

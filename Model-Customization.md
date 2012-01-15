@@ -7,7 +7,7 @@ The easiest way to declare gmaps4rails in your model is:
 
 The following default config will be assumed:
 
-* `:process_geocoding => true` : the geocode will be performed each time the model through a validate method
+* `:process_geocoding => true` : the geocode will be performed each time the model is run through a validate method
 
 * `:validation => true` : if the position of the address provided isn't found by google, an error will be displayed
 

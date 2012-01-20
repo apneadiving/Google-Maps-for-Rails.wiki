@@ -91,3 +91,7 @@ Here is an example:
         { //Geolocation not supported by the user's browser
         }
      }
+
+# Gists:
+
+https://gist.github.com/1643990

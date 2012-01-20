@@ -33,5 +33,5 @@ Here is an example which speaks for itself:
                      })
       marker.title   "i'm the title"
       marker.sidebar "i'm the sidebar"
-      marker.json    { :id => user.id, :foo => "bar" }
+      marker.json({ :id => user.id, :foo => "bar" })
     end

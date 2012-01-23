@@ -74,6 +74,62 @@ I'd do as follows:
     <% end %>
 Any remark is welcome.
 
+## Drop a marker and update fields attribute in a form
+
+This is something to use in your new or edit views.
+Provided you're creating/editing a new "Location" instance, you will be able to drop a marker by clicking on the map and update coordinates and zoom level in your form. You can drag and drop the marker and your fields will get updated again, and if you click on the map while there's a marker it will get replaced.
+
+The only things you should have to change are the fields name (e.g. 'location_attributes_latitude') for latitude, longitude and zoom, based on your model name (here: Location) and your attributes (here: latitude, longitude, gmaps_zoom). If you're not familiar with this, just inspect the html code of your page and you'll find what fields name are.
+
+Include it below the <%= gmaps4rails(@json) %>.
+
+        <% content_for :scripts do %>
+		<script type="text/javascript" charset="utf-8">
+			var markersArray = [];
+			// On click, clear markers, place a new one, update coordinates in the form
+			Gmaps.map.callback = function() {
+				google.maps.event.addListener(Gmaps.map.map, 'click', function(event) {
+				  clearOverlays();
+				  placeMarker(event.latLng);
+				  updateFormLocation(event.latLng);
+				});
+			};
+			// Update form attributes with given coordinates
+			function updateFormLocation(latLng) {
+				$('location_attributes_latitude').value = latLng.lat();
+				$('location_attributes_longitude').value = latLng.lng();
+				$('location_attributes_gmaps_zoom').value = Gmaps.map.map.getZoom();
+			}
+			// Add a marker with an open infowindow
+			function placeMarker(latLng) {
+				var marker = new google.maps.Marker({
+				    position: latLng, 
+				    map: Gmaps.map.map,
+				    draggable: true
+				});
+				markersArray.push(marker);
+				// Set and open infowindow
+				var infowindow = new google.maps.InfoWindow({
+				    content: '<div class="popup"><h2>Awesome!</h2><p>Drag me and adjust the zoom level.</p>'
+				});
+			  	infowindow.open(Gmaps.map.map,marker);
+				// Listen to drag & drop
+				google.maps.event.addListener(marker, 'dragend', function() {
+					updateFormLocation(this.getPosition());
+				});
+			}
+			// Removes the overlays from the map
+			function clearOverlays() {
+			  if (markersArray) {
+			    for (var i = 0; i < markersArray.length; i++ ) {
+			      markersArray[i].setMap(null);
+			    }
+			  }
+			  markersArray.length = 0;
+			}
+		</script>
+	<% end %>
+
 # Some details about detect_location
 
 If location of the user is detected, it will be stored in `Gmaps.map.userLocation`

@@ -79,7 +79,7 @@ Any remark is welcome.
 This is something to use in your new or edit views.
 Provided you're creating/editing a new "Location" instance, you will be able to drop a marker by clicking on the map and update coordinates and zoom level in your form. You can drag and drop the marker and your fields will get updated again, and if you click on the map while there's a marker it will get replaced.
 
-The only things you should have to change are the fields name (e.g. 'location_attributes_latitude') for latitude, longitude and zoom, based on your model name (here: Location) and your attributes (here: latitude, longitude, gmaps_zoom). If you're not familiar with this, just inspect the html code of your page and you'll find what fields name are.
+The only things you should have to change are the fields id (e.g. 'location_attributes_latitude') for latitude, longitude and zoom, based on your model name (here: Location) and your attributes (here: latitude, longitude, gmaps_zoom). If you're not familiar with this, just inspect the html code of your page and you'll find what fields id are.
 
 Include it below the <%= gmaps4rails(@json) %>.
 
@@ -96,9 +96,9 @@ Include it below the <%= gmaps4rails(@json) %>.
 			};
 			// Update form attributes with given coordinates
 			function updateFormLocation(latLng) {
-				$('location_attributes_latitude').value = latLng.lat();
-				$('location_attributes_longitude').value = latLng.lng();
-				$('location_attributes_gmaps_zoom').value = Gmaps.map.map.getZoom();
+				$('#location_attributes_latitude').val(latLng.lat());
+				$('#location_attributes_longitude').val(latLng.lng());
+				$('#location_attributes_gmaps_zoom').val(Gmaps.map.map.getZoom());
 			}
 			// Add a marker with an open infowindow
 			function placeMarker(latLng) {

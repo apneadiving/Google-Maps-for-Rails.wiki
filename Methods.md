@@ -7,7 +7,7 @@ Please note: Since Google Places only works as radius search around given geo co
 
 Also Google Places requires an API key (parameter 'key'). This just doesn't work without it.
 
-Each hash is made up: `lat (latitude), lng (longitude), name (name), reference (Google Places reference id), vicinity (place nearby), full_data (full Google return data converted to Array, see Google Places API docs for details)` retrieved by Google.
+Each hash is made up: `lat, lng, name, reference, vicinity, full_data` retrieved by Google. The field 'full_data' includes everything Google Places offers (see Google Places API docs for details).
 
 Here is an example:
 

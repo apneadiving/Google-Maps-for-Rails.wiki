@@ -18,6 +18,32 @@ Here is an example:
         #many other results...
        ]
 
+###Raw results from Google
+
+    Gmaps4rails.places_for_address('Queenstown, New Zealand', '<your_api_key>', 'Bungy', 7500, 'en', true)
+
+###Exceptions
+It could raise four kinds of exception:
+
+1. GeocodeStatus
+Basically, Google can't find the address provided: 
+         raise Gmaps4rails::GeocodeStatus, "The adress you passed seems invalid, status was: #{parse["status"]}.
+         Request was: #{request}"
+
+2. GeocodeNetStatus
+No Http Success.
+
+       raise Gmaps4rails::GeocodeNetStatus, "The request sent to google was invalid (not http success): #{request}.
+       Response was: #{resp}"
+
+3. GeocodeInvalidQuery
+The passed address is nil.
+         raise Gmaps4rails::GeocodeInvalidQuery, "you must provide an address for a places_for_address query"
+
+4. Exception
+Google Places API key is nil.
+      raise "Google Places API requires an API key"
+
 ## Geocode function
 
 ###Processed Results

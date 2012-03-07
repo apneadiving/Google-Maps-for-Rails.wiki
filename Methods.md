@@ -9,7 +9,7 @@ Also Google Places requires an API key (parameter 'key'). This just doesn't work
 
 Hint: If you leave `keyword` to be `nil` then it returns all Places around that address.
 
-Each hash is made up: `lat, lng, name, reference, vicinity, full_data` retrieved by Google. The field 'full_data' includes everything Google Places offers (see Google Places API docs for details).
+Each hash is made up: `lat, lng, name, reference, vicinity, full_data` retrieved by Google. The field 'full_data' includes everything Google Places offers (see [Google Places API Docs](http://code.google.com/intl/en/apis/maps/documentation/places/#PlaceDetailsResponses) for details).
 
 Here is an example:
 

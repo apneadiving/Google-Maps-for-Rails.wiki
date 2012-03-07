@@ -7,6 +7,8 @@ Please note: Since Google Places only works as radius search around given geo co
 
 Also Google Places requires an API key (parameter 'key'). This just doesn't work without it.
 
+Hint: If you leave `keyword` to be `nil` then it returns all Places around that address.
+
 Each hash is made up: `lat, lng, name, reference, vicinity, full_data` retrieved by Google. The field 'full_data' includes everything Google Places offers (see Google Places API docs for details).
 
 Here is an example:
@@ -50,7 +52,7 @@ No Http Success for Places call.
 
 This is the more direct version of Google Places Search. It allows you to search for Places around a given combination of latitude and longitude.
 
-Returns the same data as the `places_for_address` method does.
+Returns the same data as the `places_for_address` method does, passing a `nil` value for `keyword` also gives you all Places around the lat/lng.
 
 ###Exceptions
 It could raise three kinds of exception:

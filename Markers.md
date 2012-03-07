@@ -97,7 +97,7 @@ Include this method in your model (or better, [in controller](https://github.com
        "shadow_width" => ,    # string, facultative
        "shadow_height" => ,   # string, facultative
        "shadow_anchor" => ,   # string, facultative
-       "rich_marker" =>   ,   # html, facultative (example:  "<div class='my-marker'>It works!<img height='30' width='30' src='http://farm4.static.flickr.com/3212/3012579547_097e27ced9_m.jpg'/></div>")
+       "rich_marker" =>   ,   # html, facultative
                               # If used, all other attributes skipped except "marker_anchor". This array is used as follows:
                               # [ anchor , flat ] : flat is a boolean, anchor is an int. 
                               # See doc here: http://google-maps-utility-library-v3.googlecode.com/svn/trunk/richmarker/docs/reference.html 
@@ -119,7 +119,20 @@ Example:
        "shadow_height" => "110",
        "shadow_anchor" => [ 5, 10],
       }
-    end        
+    end
+
+Example with rich marker:
+
+    def gmaps4rails_marker_picture
+      {
+        "rich_marker" =>  "<div class='my-marker'>It works!<img height='30' width='30' src='http://farm4.static.flickr.com/3212/3012579547_097e27ced9_m.jpg'/></div>"
+      }
+    end
+
+And enable in your view:
+
+    <%= gmaps("markers" => {"data" => @json, "options" => {"rich_marker" => true } }) %>
+
 
 ### Create a list of your Markers in your html
 

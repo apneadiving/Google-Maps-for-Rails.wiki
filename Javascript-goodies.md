@@ -34,6 +34,12 @@ If you want to add markers to those already displayed (it doesn't check duplicat
 
      Gmaps.map.addMarkers(your_markers_json_array);     //this is a JS function
 
+## Polylines
+
+If you want to replace the current polylines with your new ones:
+ 
+     Gmaps.map.replacePolylines(your_polylines_json_array); //this is a JS function
+
 ## Others
 
 Notice that you can use all javascript functions written in the js files directly. I hope the files have enough comments to make everything clear.

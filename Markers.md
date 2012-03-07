@@ -16,7 +16,7 @@ Or:
 ### Info windows 
 
 #### Standard infowindows
-To add an infowindow (visible when you click a marker), add this method in your model:
+To add an infowindow (visible when you click a marker), add this method in your model (or better, [in controller](https://github.com/apneadiving/Google-Maps-for-Rails/wiki/Controller)):
 
         def gmaps4rails_infowindow
           # add here whatever html content you desire, it will be displayed when users clicks on the marker
@@ -77,7 +77,7 @@ Here are the steps to reproduce the example in the source.
 
 ### Add a title to your marker
 
-To add a title (visible when you are over a marker), add this method in your model:
+To add a title (visible when you are over a marker), add this method in your model (or better, [in controller](https://github.com/apneadiving/Google-Maps-for-Rails/wiki/Controller)):
 
         def gmaps4rails_title
           # add here whatever text you desire
@@ -85,7 +85,7 @@ To add a title (visible when you are over a marker), add this method in your mod
 
 ### Customize each marker
 
-Include this method in your model to customize markers:
+Include this method in your model (or better, [in controller](https://github.com/apneadiving/Google-Maps-for-Rails/wiki/Controller)) to customize markers:
 
     def gmaps4rails_marker_picture
      {
@@ -97,7 +97,7 @@ Include this method in your model to customize markers:
        "shadow_width" => ,    # string, facultative
        "shadow_height" => ,   # string, facultative
        "shadow_anchor" => ,   # string, facultative
-       "rich_marker" =>   ,   # html, facultative
+       "rich_marker" =>   ,   # html, facultative (example:  "<div class='my-marker'>It works!<img height='30' width='30' src='http://farm4.static.flickr.com/3212/3012579547_097e27ced9_m.jpg'/></div>")
                               # If used, all other attributes skipped except "marker_anchor". This array is used as follows:
                               # [ anchor , flat ] : flat is a boolean, anchor is an int. 
                               # See doc here: http://google-maps-utility-library-v3.googlecode.com/svn/trunk/richmarker/docs/reference.html 
@@ -123,7 +123,7 @@ Example:
 
 ### Create a list of your Markers in your html
 
-in your model
+in your model (or better, [in controller](https://github.com/apneadiving/Google-Maps-for-Rails/wiki/Controller))
 
     def gmaps4rails_sidebar
       "<span class="foo">#{name}</span>" #put whatever you want here

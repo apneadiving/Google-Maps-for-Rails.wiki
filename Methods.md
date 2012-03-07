@@ -31,17 +31,42 @@ Basically, Google can't find the address provided:
          Request was: #{request}"
 
 2. GeocodeNetStatus
-No Http Success.
+No Http Success for Geocoder call.
        raise Gmaps4rails::GeocodeNetStatus, "The request sent to google was invalid (not http success): #{request}.
        Response was: #{resp}"
 
-3. GeocodeInvalidQuery
-The passed address is nil.
-         raise Gmaps4rails::GeocodeInvalidQuery, "you must provide an address for a places_for_address query"
+3. PlacesStatus
+Basically, Google couldn't find any Places results for given parameters.
+         raise Gmaps4rails::PlacesStatus, "The address you passed seems invalid, status was: #{parse["status"]}.
 
-4. Exception
-Google Places API key is nil.
-      raise "Google Places API requires an API key"
+4. PlacesNetStatus
+No Http Success for Places call.
+      raise Gmaps4rails::PlacesNetStatus, "The request sent to google was invalid (not http success): #{request}.
+
+## Google places (for lat/lng) function
+
+###Processed Results
+`Gmaps4rails.places(lat, lng, key, keyword = nil, radius = 7500, lang="en", raw = false, protocol = 'https')` retrieves an Array of Hash of Google Places records. 
+
+This is the more direct version of Google Places Search. It allows you to search for Places around a given combination of latitude and longitude.
+
+Returns the same data as the `places_for_address` method does.
+
+###Exceptions
+It could raise three kinds of exception:
+
+1. PlacesInvalidQuery
+Passed lat or lng were nil.
+       raise Gmaps4rails::PlacesInvalidQuery, "You must provide at least a lat/lon for a Google places query"
+
+2. PlacesStatus
+Basically, Google couldn't find any Places results for given parameters.
+         raise Gmaps4rails::PlacesStatus, "The address you passed seems invalid, status was: #{parse["status"]}.
+
+3. PlacesNetStatus
+No Http Success for Places call.
+      raise Gmaps4rails::PlacesNetStatus, "The request sent to google was invalid (not http success): #{request}.
+
 
 ## Geocode function
 

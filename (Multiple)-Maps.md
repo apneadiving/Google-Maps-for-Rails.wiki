@@ -50,8 +50,11 @@ is a shortcut for:
 
     <%= gmaps("map_options" => { "detect_location" => true, "center_on_user" => true, "zoom" => 6},"markers" => { "data" => @json }) %>
 
-Some of the [options provided by the Google Maps API ](http://code.google.com/apis/maps/documentation/javascript/reference.html#MapOptions)
- can't be set via the `gmaps()` helper. For these cases you can interact with the map in JavaScript via the `Gmaps.map.callback` function.
+All [options provided by the Google Maps API ](http://code.google.com/apis/maps/documentation/javascript/reference.html#MapOptions)
+ can be set via the `gmaps()` helper. Simply use proceed this way:
+
+    <%= gmaps(:map_options => { :raw => "{styles: customStyle, disableDefaultUI: true}"},
+              :markers     => { "data" => @json }) %>
 
 # Multiple maps
 

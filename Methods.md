@@ -3,7 +3,7 @@
 ###Processed Results
 `Gmaps4rails.places_for_address(address, key, keyword = nil, radius = 7500, lang="en", raw = false)` retrieves an Array of Hash of Google Places records. 
 
-Please note: Since Google Places only works as radius search around given geo coordinates, you have to pass a geocodeable 'address' to this method which gets geocoded first. After that, a Places search with radius 'radius' is perfomed.
+Please note: Since Google Places only works as radius search around given geo coordinates, you have to pass a geocodeable 'address' to this method which gets geocoded first. After that, a Places search with radius 'radius' (given in meters) is perfomed.
 
 Also Google Places requires an API key (parameter 'key'). This just doesn't work without it.
 

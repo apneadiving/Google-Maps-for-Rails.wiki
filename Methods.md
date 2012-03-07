@@ -32,7 +32,6 @@ Basically, Google can't find the address provided:
 
 2. GeocodeNetStatus
 No Http Success.
-
        raise Gmaps4rails::GeocodeNetStatus, "The request sent to google was invalid (not http success): #{request}.
        Response was: #{resp}"
 

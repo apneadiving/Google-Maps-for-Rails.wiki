@@ -1,6 +1,11 @@
+####1.4.6
+* Included contributions to include language params
+
+* fixed bug when block passed to `to_gmaps4rails`
+
 ####1.4.2
 
-* Reusing `ActiveSuppot.onload` to include `acts_as_gmappable`
+* Reusing `ActiveSupport.onload` to include `acts_as_gmappable`
 
 ###1.4.1
 * builtin support for Mongoid

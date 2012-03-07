@@ -1,3 +1,12 @@
+## Google places function
+
+###Processed Results
+`Gmaps4rails.places_for_address(address, key, keyword = nil, radius = 7500, lang="en", raw = false)` retrieves first data record as returned by Google Places query. 
+
+Please note: Since Google Places only works as radius search around given geo coordinates, you have to pass a geocodeable 'address' to this method which gets geocoded first. After that, a Places search with radius 'radius' is perfomed.
+
+Also Google Places requires an API key (parameter 'key'). This just doesn't work without it.
+
 ## Geocode function
 
 ###Processed Results

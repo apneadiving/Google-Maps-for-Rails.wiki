@@ -1,3 +1,6 @@
+####1.4.7
+* Now default is no clustering to prevent unnecessary load of js libraries
+
 ####1.4.6
 * Included contributions to include language params
 

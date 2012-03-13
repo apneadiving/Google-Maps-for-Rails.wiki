@@ -16,3 +16,9 @@ from being included if you set `enable_js` to `false` as a third argument.
          enable_js  = false %>
      <%= gmaps( data_hash, enable_css, enable_js)          %>
      <%= gmaps4rails( markers_json, enable_css, enable_js) %>
+
+## Overriding CSS or JS
+
+If you want to adjust the width or height then make sure you run the generator and then edit he css or js accordingly
+
+     rails generate gmaps4rails:install

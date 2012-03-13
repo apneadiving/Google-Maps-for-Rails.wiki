@@ -22,3 +22,5 @@ from being included if you set `enable_js` to `false` as a third argument.
 If you want to adjust the width or height then make sure you run the generator and then edit he css or js accordingly
 
      rails generate gmaps4rails:install
+
+If you are running Rails 3.1 or above make sure you restart your rails server to pick up the new files.

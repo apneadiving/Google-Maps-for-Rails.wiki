@@ -34,6 +34,7 @@
 * [[HowTo + Tests]]
 * [[Proxy Support]]
 * [[Miscellaneous]]
+* [[Known Issues]]
 
 
 * [[Changelog]]

@@ -57,6 +57,17 @@ If you want to load additional apis (such as `places`), simply pass them in the 
               })
      %> 
 
+***
+
+If you want to pass special options for localization, you can pass them in the hash:
+
+    <%= gmaps({
+              "map_options" => {:language => 'ru', :hl => 'ru', :region => 'ru'}
+              })
+     %> 
+
+more info: https://developers.google.com/maps/documentation/javascript/basics#Localization
+
 ### Bing
 
 For Infowindows, you can have `description` which is raw text or `htmlContent`:

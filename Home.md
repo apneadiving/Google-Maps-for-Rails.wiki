@@ -22,6 +22,7 @@
 ####JS / Ajax
 * [[Javascript goodies]]
 * [[Add Google Adsense to Google Maps]]
+* [[Using with UJS]]
 
 ### Model Layer
 * [[Methods]]

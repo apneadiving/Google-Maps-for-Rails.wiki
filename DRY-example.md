@@ -1,6 +1,6 @@
 Here is a great DRY piece of code suggested by Mircea Pricop [[https://github.com/mirceapricop]]
 
-    acts_as_gmappable :lat => 'lat', :lng => 'lng', :check_process => :prevent_geocoding,
+    acts_as_gmappable :lat => 'lat', :lng => 'lng', :checker => :prevent_geocoding,
                       :address => "address", :normalized_address => "address",
                       :msg => "Sorry, not even Google could figure out where that is"
 

@@ -36,6 +36,6 @@
 * [[Proxy Support]]
 * [[Miscellaneous]]
 * [[Known Issues]]
-
+* [[Google-Maps-and-Twitter-Bootstrap]]
 
 * [[Changelog]]

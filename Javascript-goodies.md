@@ -16,7 +16,7 @@ Check here the valid json format you should provide: [[https://github.com/apnead
 
 ## Callback
 
-If you want to create a callback called once the map and items are created, include the following code in your view:
+If you want to create a callback called once the map and items are created, include the following code in your view within a `content_for :scripts`:
 
     <script type="text/javascript" charset="utf-8">
     Gmaps.map.callback = function() {

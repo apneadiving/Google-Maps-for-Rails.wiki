@@ -35,3 +35,5 @@ Here is an example which speaks for itself:
       marker.sidebar "i'm the sidebar"
       marker.json({ :id => user.id, :foo => "bar" })
     end
+
+Note - Make sure you are serving up the width and height parameters as type int rather than string when using custom markers. Otherwise you run into issues with tiling issues in newer versions of the gmaps api  (see: https://github.com/apneadiving/Google-Maps-for-Rails/issues/183).

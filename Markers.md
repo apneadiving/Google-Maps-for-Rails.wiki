@@ -89,14 +89,14 @@ Include this method in your model (or better, [in controller](https://github.com
 
     def gmaps4rails_marker_picture
      {
-      "picture" => ,          # string, mandatory
-       "width" =>  ,          # string, mandatory
-       "height" => ,          # string, mandatory
-       "marker_anchor" => ,   # array, facultative
-       "shadow_picture" => ,  # string, facultative
-       "shadow_width" => ,    # string, facultative
-       "shadow_height" => ,   # string, facultative
-       "shadow_anchor" => ,   # string, facultative
+      "picture" => ,          # string,  mandatory
+       "width" =>  ,          # integer, mandatory
+       "height" => ,          # integer, mandatory
+       "marker_anchor" => ,   # array,   facultative
+       "shadow_picture" => ,  # string,  facultative
+       "shadow_width" => ,    # string,  facultative
+       "shadow_height" => ,   # string,  facultative
+       "shadow_anchor" => ,   # string,  facultative
        "rich_marker" =>   ,   # html, facultative
                               # If used, all other attributes skipped except "marker_anchor". This array is used as follows:
                               # [ anchor , flat ] : flat is a boolean, anchor is an int. 

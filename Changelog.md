@@ -1,3 +1,12 @@
+####1.5.0
+* much refactoring
+
+* cleaner code organization to help  maintenance + Travis integration
+
+* removed css from assets
+
+* removed enable_js and enable_css options in gmaps helper
+
 ####1.4.7
 * Now default is no clustering to prevent unnecessary load of js libraries
 

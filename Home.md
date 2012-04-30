@@ -9,7 +9,6 @@
 * [[Controller]]
 
 ### View Layer
-* [[View helper]]
 * [[(Multiple) Maps]]
 * [[Markers]]
 * [[Circles]]

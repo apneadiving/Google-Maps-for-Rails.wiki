@@ -7,6 +7,8 @@
 
 * removed enable_js and enable_css options in gmaps helper
 
+* deprecates `Gmaps.map.map`in favor of `Gmaps.map.serviceObject`
+
 ####1.4.7
 * Now default is no clustering to prevent unnecessary load of js libraries
 

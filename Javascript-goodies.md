@@ -8,6 +8,10 @@ From v1.0.0:
 
 * all javascript map objects are stored in the `Gmaps` object. To access these, simply type: `Gmaps.the_map_id`. By default, it's `Gmaps.map`
 
+From v1.5.0:
+
+`Gmaps.map.map` is deprecated in favor of `Gmaps.map.serviceObject`
+
 # JS Functions
 
 Gmaps4rails allows you to update your map on the fly.
@@ -94,7 +98,7 @@ Include it below the <%= gmaps4rails(@json) %>.
 			var markersArray = [];
 			// On click, clear markers, place a new one, update coordinates in the form
 			Gmaps.map.callback = function() {
-				google.maps.event.addListener(Gmaps.map.map, 'click', function(event) {
+				google.maps.event.addListener(Gmaps.map.serviceObject, 'click', function(event) {
 				  clearOverlays();
 				  placeMarker(event.latLng);
 				  updateFormLocation(event.latLng);
@@ -104,13 +108,13 @@ Include it below the <%= gmaps4rails(@json) %>.
 			function updateFormLocation(latLng) {
 				$('#location_attributes_latitude').val(latLng.lat());
 				$('#location_attributes_longitude').val(latLng.lng());
-				$('#location_attributes_gmaps_zoom').val(Gmaps.map.map.getZoom());
+				$('#location_attributes_gmaps_zoom').val(Gmaps.map.serviceObject.getZoom());
 			}
 			// Add a marker with an open infowindow
 			function placeMarker(latLng) {
 				var marker = new google.maps.Marker({
 				    position: latLng, 
-				    map: Gmaps.map.map,
+				    map: Gmaps.map.serviceObject,
 				    draggable: true
 				});
 				markersArray.push(marker);
@@ -118,7 +122,7 @@ Include it below the <%= gmaps4rails(@json) %>.
 				var infowindow = new google.maps.InfoWindow({
 				    content: '<div class="popup"><h2>Awesome!</h2><p>Drag me and adjust the zoom level.</p>'
 				});
-			  	infowindow.open(Gmaps.map.map,marker);
+			  	infowindow.open(Gmaps.map.serviceObject,marker);
 				// Listen to drag & drop
 				google.maps.event.addListener(marker, 'dragend', function() {
 					updateFormLocation(this.getPosition());

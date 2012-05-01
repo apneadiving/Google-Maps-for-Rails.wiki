@@ -15,7 +15,7 @@ Gmaps.map.callback = function() {
       adUnitOptions = {
         format: google.maps.adsense.AdFormat.HALF_BANNER,
         position: google.maps.ControlPosition.RIGHT_BOTTOM,
-        map: Gmaps.map.map,
+        map: Gmaps.map.serviceObject,
         visible: true,
         publisherId: "ca-pub-3964215240206120"
       };

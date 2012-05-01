@@ -31,7 +31,6 @@
 ####Tips
 * [[Mongoïd]]
 * [[What about Rails 2.x ?]]
-* [[HowTo + Tests]]
 * [[Proxy Support]]
 * [[Miscellaneous]]
 * [[Google-Maps-and-Twitter-Bootstrap]]

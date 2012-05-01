@@ -1,11 +1,11 @@
 Here is a great DRY piece of code suggested by Mircea Pricop [[https://github.com/mirceapricop]]
 
-    acts_as_gmappable :lat => 'lat', :lng => 'lng', :checker => :prevent_geocoding,
+    acts_as_gmappable :lat => 'lat', :lng => 'lng', :process_geocoding => :geocode?,
                       :address => "address", :normalized_address => "address",
                       :msg => "Sorry, not even Google could figure out where that is"
 
-    def prevent_geocoding
-      address.blank? || (!lat.blank? && !lng.blank?) 
+    def geocode?
+      !(address.blank? || (!lat.blank? && !lng.blank?))
     end
 
 The columns in his db are, `lat`, `lng`, `address`, `gmaps`.

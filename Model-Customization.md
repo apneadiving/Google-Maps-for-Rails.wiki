@@ -25,13 +25,13 @@ All or part of these default behaviors can be customized with the following argu
 
 * `:lng` : string
 
-* `:process_geocoding` : true/false 
+* `:process_geocoding` : true/false/Proc/String/symbol
 
-These are only used if `process_geocoding` is true:
+These are only used if `process_geocoding` returns true:
 
-* `:check_process` : Either a Boolean (most obvious case), Symbol (in this case, it should refer to an instance method's name), or Proc. The rule is: when set to false, geocoding will be made at every save/update.
+* `:check_process` : Either a Boolean (most obvious case), Symbol (in this case, it should refer to an instance method's name), or Proc. This is not taken into account when `process_geocoding` is a Proc or a method name.
 
-* `:checker` : string (only if check_process is true), could be a method or a db column boolean
+* `:checker` : string (only if check_process is true), could be a method or a db column boolean. This is not taken into account when `process_geocoding` is a Proc or a method name.
 
 * `:validation` : Either a Boolean (most obvious case), Symbol (in this case, it should refer to an instance method's name), or Proc.
 

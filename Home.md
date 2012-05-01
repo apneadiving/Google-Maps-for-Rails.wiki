@@ -4,7 +4,6 @@
 * [[Security Warning]]
 * [[From 0.x.x to 1.x.x]]
 * [[From (1.0.0, 1.4.x) to 1.5.0]]
-* [[Screencasts]]
 
 ###Controller Layer
 * [[Controller]]

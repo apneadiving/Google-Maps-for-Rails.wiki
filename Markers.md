@@ -213,7 +213,7 @@ These options set default styling for your markers.
 
 You can pass options this way:
 
-    <%= gmaps("markers" => { "data" => @markers, "options" => { "marker_picture" => your_pic, "marker_width" => 22, "marker_length" => 32 } }) %>
+    <%= gmaps("markers" => { "data" => @markers, "options" => { "picture" => your_pic, "width" => 22, "length" => 32 } }) %>
 
 ### Customize 
 

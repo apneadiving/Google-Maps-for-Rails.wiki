@@ -12,7 +12,7 @@ Here are the defaults used for the map:
     mapTypeControl:  null,        // display the map type dropdown, unless set to false it will be displayed
     detect_location: false,        // should the browser attempt to use geolocation detection features of HTML5?
     center_on_user: false,         // centers map on the location detected through the browser
-    zoom :            1,           // initial zoom
+    zoom :            1,           // initial zoom. Set, 'auto_zoom' to false before setting 'zoom' value. This enables the 'zoom' value to overide the default.
     maxZoom:       null,           //max zoom level
     minZoom:       null,           //min zoom level   
     auto_adjust:   true,           //adjust the map to the markers if set to true

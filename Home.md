@@ -33,6 +33,6 @@
 * [[What about Rails 2.x ?]]
 * [[Proxy Support]]
 * [[Miscellaneous]]
-* [[Google-Maps-and-Twitter-Bootstrap]]
+* [[Google Maps with Twitter Bootstrap or Zurb Foundation]]
 
 * [[Changelog]]

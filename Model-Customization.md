@@ -13,7 +13,7 @@ The following default config will be assumed:
 
 * `:lat => "latitude"`, `:lng => "longitude"` :  latitude and longitude will be saved in the columns `latitude` and `longitude`
 
-* `:check_process => true`, `:checker => "gmaps"` : the status of the geocode, will be checked in a method or in db column boolean called `gmaps`. Note: If :check_process is set to false then lat & long will be updated when the model is saved.
+* `:check_process => true`, `:checker => "gmaps"` : the status of the geocode, will be checked in a method or in db column boolean called `gmaps`. Note: If :check_process is set to false then lat & long will be updated when the model is updated.
 
 * `:address =>"gmaps4rails_address"`: will look for the default `gmaps4rails_address`
 

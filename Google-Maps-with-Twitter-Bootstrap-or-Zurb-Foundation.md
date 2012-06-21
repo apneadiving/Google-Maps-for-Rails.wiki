@@ -2,6 +2,6 @@ Using google maps with twitter bootstrap or Zurb Foundation causes errors in the
 
 In your gmaps4rails.css you need to add 
 `img { max-width: none; }`
-To either the .map_controller or .gmaps4rails_map
+To either the .map_container or .gmaps4rails_map
 
 eg: - .map_container img{max-width: none;}

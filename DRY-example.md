@@ -5,7 +5,7 @@ Here is a great DRY piece of code suggested by Mircea Pricop [[https://github.co
                       :msg => "Sorry, not even Google could figure out where that is"
 
     def geocode?
-      !(address.blank? || (!lat.blank? && !lng.blank?)) || address_changed?
+      (!address.blank? && (lat.blank? || lng.blank?)) || address_changed?
     end
 
 The columns in his db are, `lat`, `lng`, `address`, `gmaps`.

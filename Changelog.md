@@ -1,3 +1,11 @@
+####1.5.4
+
+Integrated pull request: Mongoid support for field with Array type
+
+####1.5.3
+
+Integrated pull requests.
+
 ####1.5.0
 * much refactoring
 

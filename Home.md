@@ -17,6 +17,7 @@
 * [[Direction]]
 * [[Kml]]
 * [[Display Everything!]]
+* [[Escape (or not) js urls in html]]
 
 ####JS / Ajax
 * [[Javascript goodies]]

@@ -1,3 +1,9 @@
+####1.5.5
+
+* Escaping url's js is now conditional
+
+* removed `utf-8` from partial 
+
 ####1.5.4
 
 Integrated pull request: Mongoid support for field with Array type

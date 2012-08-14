@@ -30,7 +30,7 @@
 * [[DRY example]]
 
 ####Tips
-* [[Mongoïd]]
+* [[Mongoid]]
 * [[What about Rails 2.x ?]]
 * [[Proxy Support]]
 * [[Miscellaneous]]

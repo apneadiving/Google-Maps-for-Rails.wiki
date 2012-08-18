@@ -29,7 +29,7 @@ If you want to create a callback called once the map and items are created, incl
     </script>
 
 ## Markers
-(be carefull, when replacing markers from js, u need array, not json - http://stackoverflow.com/questions/7680059/gmaps4rails-replacemarkers-not-working-javascript?rq=1)
+(be carefull, when replacing markers from js - http://stackoverflow.com/questions/7680059/gmaps4rails-replacemarkers-not-working-javascript?rq=1)
 If you want to replace the current markers with your new ones:
  
      Gmaps.map.replaceMarkers(your_markers_json_array); //this is a JS function

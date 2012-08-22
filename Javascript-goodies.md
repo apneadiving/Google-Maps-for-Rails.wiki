@@ -28,6 +28,7 @@ If you want to create a callback called once the map and items are created, incl
     }
     </script>
 
+Keep in mind that if you are replacing markers, you have to run Gmaps.map.callback function again, overwise, no callback for you.
 ## Markers
 (be carefull, when replacing markers from js - http://stackoverflow.com/questions/7680059/gmaps4rails-replacemarkers-not-working-javascript?rq=1)
 If you want to replace the current markers with your new ones:

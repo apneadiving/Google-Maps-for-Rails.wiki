@@ -27,7 +27,7 @@ The Google map will be embedded in the following html:
 
 You can change html this way:
 
-    <%= gmaps( :map_options => { :container_class => "foo", :id => "bar", :class => "baz" } %>
+    <%= gmaps( :map_options => { :container_class => "foo", :id => "bar", :class => "baz" } ) %>
 
 creating the following html:
 

@@ -1,7 +1,7 @@
 ## Default Configuration
 Here are the defaults used for the map:
 
-    container_id:        "map_container",
+    container_class:        "map_container",
     id:               "map",
     type:             "ROADMAP",   // HYBRID, ROADMAP, SATELLITE, TERRAIN
     center_latitude : 0,

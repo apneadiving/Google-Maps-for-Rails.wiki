@@ -1,3 +1,7 @@
+####2.0.0
+
+* new Javascript Object Oriented reference
+
 ####1.5.6
 
 * js callback on geolocation success

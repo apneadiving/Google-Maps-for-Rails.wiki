@@ -1,3 +1,11 @@
+####1.5.6
+
+* js callback on geolocation success
+
+* `client` param in google queries
+
+* ability to disable boundary adjustment on replacing markers 
+
 ####1.5.5
 
 * Escaping url's js is now conditional

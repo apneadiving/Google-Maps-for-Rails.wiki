@@ -20,7 +20,7 @@ Gmaps.map = new Gmaps4RailsGoogle();
 Gmaps.load_map = function() {
     Gmaps.map.map_options.maxZoom = 15;
     Gmaps.map.initialize();
-    Gmaps.map.markers = <%= @json.to_gmaps4rails %>;
+    Gmaps.map.markers = <%=raw @json.to_gmaps4rails %>;
     Gmaps.map.create_markers();
     Gmaps.map.adjustMapToBounds();
     Gmaps.map.callback();

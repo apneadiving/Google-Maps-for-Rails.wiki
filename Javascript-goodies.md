@@ -12,6 +12,10 @@ From v1.5.0:
 
 `Gmaps.map.map` is deprecated in favor of `Gmaps.map.serviceObject`
 
+From v2.0:
+
+`Gmaps.map.serviceObject` is deprecated in favor of `Gmaps.map.getMapObject()`
+
 # JS Functions
 
 Gmaps4rails allows you to update your map on the fly.

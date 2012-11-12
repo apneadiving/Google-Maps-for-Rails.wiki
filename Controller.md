@@ -36,4 +36,6 @@ Here is an example which speaks for itself:
       marker.json({ :id => user.id, :foo => "bar" })
     end
 
+In the view, one would then access the user object passed in by locals. "TODO: Include example for using the user object in the partial template."
+
 Note - Make sure you are serving up the width and height parameters as type int rather than string when using custom markers. Otherwise you run into issues with tiling issues in newer versions of the gmaps api  (see: https://github.com/apneadiving/Google-Maps-for-Rails/issues/183).

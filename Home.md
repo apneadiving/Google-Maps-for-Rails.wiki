@@ -24,6 +24,7 @@
 * [[Javascript goodies]]
 * [[Add Google Adsense to Google Maps]]
 * [[Using with UJS]]
+* [[Ensure your map is loaded in callback]]
 
 ### Model Layer
 * [[Methods]]

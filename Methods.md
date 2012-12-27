@@ -75,7 +75,7 @@ No Http Success for Places call.
 ###Processed Results
 `Gmaps4rails.geocode(address)` retrieves an Array of Hash of potential coordinates.
 
-Each hash is made up: `latitude`, `longitude`, `matched_adress` and `bounds retrieved by Google.
+Each hash is made up: `latitude`, `longitude`, `matched_adress` and `bounds` retrieved by Google.
 
 Here is an example:
 

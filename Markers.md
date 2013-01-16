@@ -215,7 +215,7 @@ You can pass options this way:
 
     <%= gmaps("markers" => { "data" => @markers, "options" => { "picture" => your_pic, "width" => 22, "length" => 32 } }) %>
 
-### Customize 
+### Customize Clusterer Images 
 
 You can customize the pics used by the clusterer by setting the `Gmaps.map.customClusterer` js function in your code.
 
@@ -245,3 +245,33 @@ Here is an example:
         height: 44,
       }];
     }
+
+Another way to do it is to specify custom clusterer images in your `gmaps4rails.base.js.coffee`
+
+1. Navigate to: `app/assets/javascripts/gmaps4rails/gmaps4rails.base.js.coffee`
+2. Change the `@customClusterer` value from `false`, to the custom image values you want to use.
+ 
+Here is an example with three custom clusterer image sizes: 
+
+    @customClusterer    = ->  
+      [{
+        textSize: 10, 
+        textColor: '#fff',
+        url: "assets/your_custom_cluster_image_small.png", // <- your custom image is specified here
+        height: 56,
+        width: 56
+      },
+      {
+        textSize: 10, 
+        textColor: '#fff',
+        url: "assets/your_custom_cluster_image_mid.png", // <- and here
+        height: 59,
+        width: 59
+      },
+      {
+        textSize: 10, 
+        textColor: '#fff',
+        url: "assets/your_custom_cluster_image_large.png", // <- and here
+        width: 66,
+        height: 66
+      }]

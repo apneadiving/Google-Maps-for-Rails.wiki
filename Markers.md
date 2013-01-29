@@ -104,7 +104,12 @@ Include this method in your model (or better, [in controller](https://github.com
      }
     end
 
-Note: the picture should be properly resized.
+Notes:
+
+ - the picture should be properly resized.
+
+ - you could leverage the google's chart api to have customized marker, [see answer on stackoverflow](http://stackoverflow.com/questions/12691330/set-marker-color-when-using-google-maps-for-rails-gem-in-rails)
+
 
 Example:
 

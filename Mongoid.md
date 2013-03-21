@@ -1,5 +1,5 @@
 Here is a snippet from [@jmcopeland](https://github.com/jmcopeland), `gmaps4rails` is just an include away:
-
+```ruby
      class Venue
       include Gmaps4rails::ActsAsGmappable
       include Mongoid::Document
@@ -8,11 +8,11 @@ Here is a snippet from [@jmcopeland](https://github.com/jmcopeland), `gmaps4rail
       field :location, :type => Array, :geo => true, :lat => :latitude, :lng => :longitude
 
       geo_index :location
-      ...
+      #...
     end
-
+```
 In the very near future there will be support for `Mongoid::Geospatial`, the successor of `Mongoid::Geo` - something like this (this example also includes geocoder integration):
-
+```ruby
      class Venue
       include Gmaps4rails::ActsAsGmappable
       include Mongoid::Document
@@ -68,3 +68,4 @@ In the very near future there will be support for `Mongoid::Geospatial`, the suc
          address && !address.street.blank?
       end
     end
+```

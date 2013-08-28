@@ -15,6 +15,8 @@ The following default config will be assumed:
 
 * `:check_process => true`, `:checker => "gmaps"` : the status of the geocode, will be checked in a method or in db column boolean called `gmaps`. Note: If :check_process is set to false then lat & long will be updated when the model is updated.
 
+If you have a boolean field `gmaps` (assuming you use the defaults above), and set it `false` before saving your model, your address will be geocoded and the boolean will be reset to `true`. In other words, set it `false` before updating your model if the address as dirty (needs to be geocoded), and it will automatically be reset to `true` after the geocoding is complete.
+
 * `:address =>"gmaps4rails_address"`: will look for the default `gmaps4rails_address`
 
 ### Custom

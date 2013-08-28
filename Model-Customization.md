@@ -63,3 +63,25 @@ end
 You could do the following:
 
     acts_as_gmappable :process_geocoding => false
+
+### Another example related to the gmaps boolean
+
+Suppose foo is an instance of your model which has has fields `gmaps` and `address` and `longitude` and `latitude` and the model definition includes:
+
+    acts_as_gmappable
+
+    def gmaps4rails_address
+      self.address
+    end
+
+
+`foo.update_attribute :gmaps, true  # the 'do nothing' state for gmaps`
+
+this changes the address, but does NOT geocode it (eg, does not change the latitude and longitude values)
+`foo.update_attribute :address, "100 wall street, new york, ny 10005"`
+
+this changes the address AND geocodes the new address (sets longitude & latitude):
+`foo.update_attributes :address => "90 Water St, New York, NY 10005", :gmaps => false`
+
+foo.gmaps is true (it gets reset after the geocoding is done)
+

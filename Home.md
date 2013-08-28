@@ -28,7 +28,7 @@
 
 ### Model Layer
 * [[Methods]]
-* [[Model Customization]]
+* [[Model Customization]] (including the gmaps boolean)
 * [[DRY example]]
 
 ####Tips

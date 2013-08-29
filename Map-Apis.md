@@ -10,6 +10,8 @@ Since 0.10.0, you can choose your map API from the following:
 
 * Bing
 
+* Yandex.Maps APIv2
+
 * [tell me what map provider you use](http://t.co/cnooUOQ)
 
 ## How to?

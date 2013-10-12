@@ -92,7 +92,8 @@ Include this method in your model (or better, [in controller](https://github.com
       "picture" => ,          # string,  mandatory
        "width" =>  ,          # integer, mandatory
        "height" => ,          # integer, mandatory
-       "marker_anchor" => ,   # array,   facultative
+       "marker_anchor" => ,   # array,   facultative, [0, 0] is the upper left corner 
+                              #                       and [width, height] is the bottom right
        "shadow_picture" => ,  # string,  facultative
        "shadow_width" => ,    # string,  facultative
        "shadow_height" => ,   # string,  facultative

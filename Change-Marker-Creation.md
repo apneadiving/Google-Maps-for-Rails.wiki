@@ -62,3 +62,7 @@ class InfoBoxBuilder extends Gmaps.Google.Builders.Marker # inherit from base bu
 
 handler = Gmaps.build 'Google', { builders: { Marker: InfoBoxBuilder} }
 ````
+
+Of course, we'd need to have the infobox javascript:
+
+    <script src='//google-maps-utility-library-v3.googlecode.com/svn/tags/infobox/1.1.9/src/infobox_packed.js' type='text/javascript'></script>

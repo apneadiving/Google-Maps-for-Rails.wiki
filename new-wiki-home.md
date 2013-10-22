@@ -10,4 +10,4 @@
 ### Questions?
 
 - read the code, it's not much js
-- post them on [stackoverflow](http://stackoverflow.com/)
+- post on [stackoverflow](http://stackoverflow.com/)

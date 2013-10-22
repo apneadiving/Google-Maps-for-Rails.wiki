@@ -6,6 +6,21 @@ So:
 - if you want to change how your objects are built, change the builders.
 - if you want to change the object you retrieve, change the models.
 
+# First things first
+
+The first method you'd trigger from your handler is `buildMap`.
+
+the signature of the method is `buildMap(options, onMapLoad)`
+
+`options` are detailed in the map builder. `onMapLoad` is a function to trigger after map has been created.
+
+Example:
+
+````coffeescript
+handler.buildMap { provider: { maxZoom: 3 }, internal: {id: 'map'} }, ->
+  handler.map.centerOn({ lat: 40, lng: 5 })
+````
+
 # Handler Interface
 
 The handler lets you create all overlays. 

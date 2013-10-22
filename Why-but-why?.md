@@ -10,6 +10,6 @@ Here are some reasons:
 - now js code is very flexible: you can inject your own dependencies without touching the core.
 - other map providers should be handled by different gems, like `oauth` has `oauth linked in`, `oauth facebook` ...
 
-I'm deeply sorry if it breaks some of your existing code, but be aware previous versions still exist but I wont maintain them.
+I'm deeply sorry if it breaks some of your existing code, but be aware previous versions still exist.
 
 I've kept what was supposed to be the new v2 (one year ago) [here](https://github.com/apneadiving/Google-Maps-for-Rails/tree/v2.0.pre)

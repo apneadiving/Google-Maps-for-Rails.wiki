@@ -27,4 +27,4 @@ If you only have to add a single overlay:
 data are info expected to build our object.
 options are the one used by google, straight.
 
-Check the builders to get all details, they are provided before the constructor.
+{Check the builders to get all details}[https://github.com/apneadiving/Google-Maps-for-Rails/tree/master/vendor/assets/javascripts/gmaps/google/builders], they are provided before the constructor.

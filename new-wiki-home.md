@@ -7,6 +7,7 @@
 
 * [[Why but why?]]
 
-If you have questions:
+### Questions?
+
 - read the code, it's not much js
 - post them on [stackoverflow](http://stackoverflow.com/)

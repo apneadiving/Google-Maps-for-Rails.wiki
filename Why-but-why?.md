@@ -9,3 +9,5 @@ Here are some reasons:
 - js base code was made to be changed by people, but people dont want to touch it!
 - now js code is very flexible: you can inject your own dependencies without touching the core.
 - other map providers should be handled by different gems, like `oauth` has `oauth linked in`, `oauth facebook` ...
+
+I'm deeply sorry if it breaks some of your existing code, but be aware previous versions still exist but I wont maintain them.

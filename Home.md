@@ -6,6 +6,7 @@
 ### Misc
 
 * [[Why but why?]]
+* [[Gmaps4rails before v2]]
 
 ### Questions?
 

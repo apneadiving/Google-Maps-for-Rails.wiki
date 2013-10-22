@@ -1,8 +1,10 @@
 Gmaps4rails v2 is a huge move.
 
-Actually I just kept the minimum code.
+Actually I just kept the minimum code: I think that gems should be sharp tools, not loads of options.
 
-Here are some reasons:
+The new version sticks to this consideration.
+
+Here are some other reasons:
 
 - geocoding is perfectly handled by [geocoder](https://github.com/alexreisner/geocoder)
 - views helpers created a magic feeling and only confused people
@@ -12,4 +14,4 @@ Here are some reasons:
 
 I'm deeply sorry if it breaks some of your existing code, but be aware previous versions still exist.
 
-I've kept what was supposed to be the new v2 (one year ago) [here](https://github.com/apneadiving/Google-Maps-for-Rails/tree/v2.0.pre)
+I've kept what was supposed to be the new v2 (one year ago, in oct 2012) [here](https://github.com/apneadiving/Google-Maps-for-Rails/tree/v2.0.pre)

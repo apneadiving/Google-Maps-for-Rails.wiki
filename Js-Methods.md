@@ -4,7 +4,7 @@ The main principle is: the handler invokes builders returning model instances.
 
 So:
 - if you want to change how your objects are built, change the builders.
-- if you want to change the object you retrieve, change the models.
+- if you want to change the objects you retrieve, change the models.
 
 # First things first
 

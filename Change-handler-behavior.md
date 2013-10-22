@@ -2,7 +2,7 @@
 
 You can inject whatever model / builder you want.
 
-Let's see some examples
+Let's see some examples.
 
 ## Rich Marker
 

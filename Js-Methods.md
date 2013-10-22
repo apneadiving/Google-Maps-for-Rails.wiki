@@ -43,3 +43,5 @@ data are info expected to build our object.
 options are the one used by google, straight.
 
 {Check the builders to get all details}[https://github.com/apneadiving/Google-Maps-for-Rails/tree/master/vendor/assets/javascripts/gmaps/google/builders], they are provided before the constructor.
+
+Notice it's highly recommended to trigger these methods in the `onMapLoad` callback so that you're sure the map is really created before you start adding overlays.

@@ -3,7 +3,7 @@
 * [[Change handler behavior]]
 * [[Json builder]]
 
-### Misc
+### V2
 
 * [[Why but why?]]
 * [[Gmaps4rails before v2]]

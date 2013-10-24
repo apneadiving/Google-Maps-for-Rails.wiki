@@ -7,6 +7,7 @@
 
 * [[Why but why?]]
 * [[Gmaps4rails before v2]]
+* [[Change log v2]]
 
 ### Questions?
 

@@ -32,7 +32,6 @@
 
 ####Tips
 * [[Mongoid]]
-* [[Twitter Bootstrap]]
 * [[What about Rails 2.x ?]]
 * [[Proxy Support]]
 * [[Miscellaneous]]

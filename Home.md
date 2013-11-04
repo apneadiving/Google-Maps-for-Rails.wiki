@@ -3,14 +3,14 @@
 * [[Change handler behavior]]
 * [[Json builder]]
 
+### Tips
+* [[Twitter bootstrap & Foundation]]
+
 ### V2
 
 * [[Why but why?]]
 * [[Gmaps4rails before v2]]
 * [[Change log v2]]
-
-###
-* [[Twitter bootstrap & Foundation]]
 
 ### Questions?
 

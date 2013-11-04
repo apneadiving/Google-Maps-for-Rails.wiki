@@ -9,6 +9,9 @@
 * [[Gmaps4rails before v2]]
 * [[Change log v2]]
 
+###
+* [[Twitter bootstrap & Foundation]]
+
 ### Questions?
 
 - read the code, it's not much js

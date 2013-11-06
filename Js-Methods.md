@@ -39,6 +39,10 @@ If you only have to add a single overlay:
 - `addPolygon(data, options)`
 - `addKml(data, options)`
 
+To remove markers created by the gem:
+- `removeMarkers(markers)`
+- `removeMarker(marker)`
+
 data are info expected to build our object.
 options are the one used by google, straight.
 

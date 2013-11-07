@@ -20,7 +20,7 @@ class RichMarkerBuilder extends Gmaps.Google.Builders.Marker #inherit from built
   rich_marker_options: ->
     boxText = document.createElement("div")
     boxText.setAttribute 'class', 'marker_container'
-    boxText.innerHTML = @args.infowindow
+    boxText.innerHTML = @args.marker     #
     _.extend(@marker_options(), { content: boxText })
 
 handler = Gmaps.build 'Google', { builders: { Marker: RichMarkerBuilder} } #dependency injection
@@ -28,7 +28,7 @@ handler = Gmaps.build 'Google', { builders: { Marker: RichMarkerBuilder} } #depe
 #then standard use
 handler.buildMap { provider: {}, internal: {id: 'map'} }, ->
   markers = handler.addMarkers([
-    {"lat": 0, "lng": 0}
+    {"lat": 0, "lng": 0, 'marker': '<span>Here!</span>'}
   ])
   handler.bounds.extendWith(markers)
   handler.fitMapToBounds()

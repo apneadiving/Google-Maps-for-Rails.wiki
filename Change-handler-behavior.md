@@ -18,10 +18,10 @@ class RichMarkerBuilder extends Gmaps.Google.Builders.Marker #inherit from built
     @serviceObject = new RichMarker options #assign marker to @serviceObject
 
   rich_marker_options: ->
-    boxText = document.createElement("div")
-    boxText.setAttribute 'class', 'marker_container'
-    boxText.innerHTML = @args.marker     #
-    _.extend(@marker_options(), { content: boxText })
+    marker = document.createElement("div")
+    marker.setAttribute 'class', 'marker_container'
+    marker.innerHTML = @args.marker
+    _.extend(@marker_options(), { content: marker })
 
 handler = Gmaps.build 'Google', { builders: { Marker: RichMarkerBuilder} } #dependency injection
 

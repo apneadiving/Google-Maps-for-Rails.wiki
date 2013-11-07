@@ -19,7 +19,7 @@ class RichMarkerBuilder extends Gmaps.Google.Builders.Marker #inherit from built
 
   rich_marker_options: ->
     boxText = document.createElement("div")
-    boxText.setAttribute("class", 'yellow')
+    boxText.setAttribute 'class', 'marker_container'
     boxText.innerHTML = @args.infowindow
     _.extend(@marker_options(), { content: boxText })
 

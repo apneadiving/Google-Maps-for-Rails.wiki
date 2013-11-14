@@ -52,8 +52,6 @@ class InfoBoxBuilder extends Gmaps.Google.Builders.Marker # inherit from base bu
     boxText.innerHTML = @args.infowindow
     @infowindow = new InfoBox(@infobox(boxText))
 
-    @bind_infowindow()
-
   infobox: (boxText)->
     content: boxText
     pixelOffset: new google.maps.Size(-140, 0)

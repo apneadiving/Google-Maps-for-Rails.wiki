@@ -1,5 +1,6 @@
 ###2.1
-create infowindows on marker click
+create infowindows on marker click.
+
 Beware to remove `@bind_infowindow()` if you did override `create_infowindow`
 
 ###2.0.5

@@ -1,3 +1,6 @@
+###2.1
+create infowindows on marker click
+
 ###2.0.3
 updated js with previous changes (were only made in coffee)
 

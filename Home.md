@@ -12,6 +12,9 @@
 * [[Gmaps4rails before v2]]
 * [[Change log v2]]
 
+### Examples
+* [[ Getting Started ]] with app examples
+
 ### Questions?
 
 - read the code, it's not much js

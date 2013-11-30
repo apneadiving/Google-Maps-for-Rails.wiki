@@ -1,4 +1,7 @@
 ###2.1
+real method to fit bounds for poly(line,gon)
+
+###2.1
 create infowindows on marker click.
 
 Beware to remove `@bind_infowindow()` if you did override `create_infowindow`

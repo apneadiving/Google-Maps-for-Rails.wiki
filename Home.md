@@ -2,6 +2,7 @@
 * [[Js Methods]]
 * [[Change handler behavior]]
 * [[Json builder]]
+* [[Event handlers]]
 
 ### Tips
 * [[Twitter bootstrap & Foundation]]

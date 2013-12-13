@@ -16,7 +16,7 @@ Now, do:
       marker.json "\"id\": #{user.id}, \"foo\": #{user.bar}"
     end
 
-Or even better:
+Or even better (and this is how you'll have to do it in v2.0):
 
     @json = User.all.to_gmaps4rails do |user, marker|
       marker.json({ :id => user.id, :foo => user.bar })

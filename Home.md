@@ -6,6 +6,7 @@
 
 ### Tips
 * [[Twitter bootstrap & Foundation]]
+* [[Sidebars]]
 
 ### V2
 

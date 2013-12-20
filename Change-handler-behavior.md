@@ -21,7 +21,7 @@ class RichMarkerBuilder extends Gmaps.Google.Builders.Marker #inherit from built
     marker = document.createElement("div")
     marker.setAttribute 'class', 'marker_container'
     marker.innerHTML = @args.marker
-    _.extend(@marker_options(), { content: marker })
+    { content: marker }
 
 handler = Gmaps.build 'Google', { builders: { Marker: RichMarkerBuilder} } #dependency injection
 

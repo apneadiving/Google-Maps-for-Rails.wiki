@@ -20,4 +20,4 @@
 ### Questions?
 
 - read the code, it's not much js
-- post on [stackoverflow](http://stackoverflow.com/)
+- post on [stackoverflow](http://stackoverflow.com/questions/tagged/gmaps4rails)

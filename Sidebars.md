@@ -1,4 +1,4 @@
-Adding sidebars has changed dramatically in v2. Here is some sample code.
+Adding sidebars has changed dramatically in v2. Here is some sample code. (Another version in the presentation available in the readme)
 
 ## Controller
 

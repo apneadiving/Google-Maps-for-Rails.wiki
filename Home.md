@@ -16,6 +16,7 @@
 * [[Change log v2]]
 
 ### Examples
+* live examples here: [http://apneadiving.github.io/](http://apneadiving.github.io/)
 * [[ Getting Started ]] with app examples
 
 ### Questions?

@@ -1,3 +1,7 @@
+###2.1.2
+Now default is not to randomize markers.
+fix leaking settings when redefining builders or models.
+
 ###2.1.1
 real method to fit bounds for poly(line,gon)
 

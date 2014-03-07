@@ -43,6 +43,15 @@ To remove markers created by the gem:
 - `removeMarkers(markers)`
 - `removeMarker(marker)`
 
+Options example:
+- `markers = handler.addMarkers(<%= raw @hash.to_json %>, {draggable: true});`
+
+You can find all the possible options [here](https://developers.google.com/maps/documentation/javascript/reference?hl=fr).
+
+For some specific docs:
+- [Marker Options](https://developers.google.com/maps/documentation/javascript/reference?hl=fr#MarkerOptions)
+- [Map Options](https://developers.google.com/maps/documentation/javascript/reference?hl=fr#MapOptions)
+
 data are info expected to build our object.
 options are the one used by google, straight.
 

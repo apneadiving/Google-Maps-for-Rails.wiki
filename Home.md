@@ -6,7 +6,6 @@
 
 ### Tips
 * [[Twitter bootstrap & Foundation]]
-* [[Sidebars]]
 * Map options (like zoom, map type, etc) are set within the `provider` key which you [read about here](https://developers.google.com/maps/documentation/javascript/reference?hl=fr#MapOptions)
 
 ### V2

@@ -3,7 +3,7 @@
 ### Disable Clusterer Icons
 Simply un-define the default clusterer with:
 
-    handler = Gmaps.build("Google", markers: { clusterer: undefined })
+    handler = Gmaps.build("Google", { markers: { clusterer: undefined  } })
 
 ### Customize Clusterer Images
 There are some companion projects to get you started. They go along with the companion

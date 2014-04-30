@@ -1,4 +1,4 @@
-You have to add markers this way
+### Adding markers
 
     markers = ... // Fetch markers
     Gmaps.store.markers =  markers.map(function(m) {
@@ -9,9 +9,11 @@ You have to add markers this way
     handler.bounds.extendWith(Gmaps.store.markers);
     handler.fitMapToBounds();
 
-And then to retrieve one specific marker by its id
+### Retrieving a specific marker
 
     Gmaps.store.markers.filter(function(m) { return m.serviceObject.id == id; })[0]
+
+### Real world example
 
 For instance, here's how to define a function `selectMarker(id)` that adds a bouncing animation and pans to a specific marker
 
@@ -21,8 +23,7 @@ For instance, here's how to define a function `selectMarker(id)` that adds a bou
           this.panTo();
           this.serviceObject.setAnimation(google.maps.Animation.BOUNCE);
         }
-        else
-          this.serviceObject.setAnimation(null);
+        else this.serviceObject.setAnimation(null);
       }
     }
 

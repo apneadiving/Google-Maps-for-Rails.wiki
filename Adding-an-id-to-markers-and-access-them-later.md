@@ -1,5 +1,7 @@
 ### Adding markers
 
+Here we cannot use `handler.addMarkers(...)` because we need to set an id on each of the marker. So we have to iterate over each marker, set the id, and add it to the map.
+
     markers = ... // Fetch markers
     Gmaps.store.markers = markers.map(function(m) {
       marker = handler.addMarker(m);

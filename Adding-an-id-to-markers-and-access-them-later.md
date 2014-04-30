@@ -1,7 +1,7 @@
 ### Adding markers
 
     markers = ... // Fetch markers
-    Gmaps.store.markers =  markers.map(function(m) {
+    Gmaps.store.markers = markers.map(function(m) {
       marker = handler.addMarker(m);
       marker.serviceObject.set('id', m.id); // You can add other attributes using set
       return marker;

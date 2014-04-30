@@ -7,6 +7,7 @@
 ### Tips
 * [[Twitter bootstrap & Foundation]]
 * Map options (like zoom, map type, etc) are set within the `provider` key which you [read about here](https://developers.google.com/maps/documentation/javascript/reference?hl=fr#MapOptions)
+* [[Adding an id to markers to access them later]]
 
 ### V2
 

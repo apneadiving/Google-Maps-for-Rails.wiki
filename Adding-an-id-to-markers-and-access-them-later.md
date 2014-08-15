@@ -7,7 +7,7 @@ Here we cannot use `handler.addMarkers(...)` because we need to set an id on eac
       marker = handler.addMarker(m);
       marker.serviceObject.set('id', m.id); // You can add other attributes using set
       return marker;
-    }
+    });
     handler.bounds.extendWith(Gmaps.store.markers);
     handler.fitMapToBounds();
 

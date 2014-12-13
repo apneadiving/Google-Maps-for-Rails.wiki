@@ -5,6 +5,6 @@ Example:
 ```
 handler = Gmaps.build("Google")
 handler.buildMap provider: {}, internal: { id: "map" }, ->
-  google.maps.event.addListener handler.getMap(), 'bounds_changed', ->
+  google.maps.event.addDomListener handler.getMap(), 'bounds_changed', ->
      console.log(handler.getMap().getBounds().getNorthEast().toString())
 ```

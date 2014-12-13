@@ -1,4 +1,4 @@
-To add an [events handler](https://developers.google.com/maps/documentation/javascript/events) you can use `google.maps.event.addListener handler.getMap(), f`.
+To add an [events handler](https://developers.google.com/maps/documentation/javascript/events) you can use `google.maps.event.addDomListener handler.getMap(), f`.
 
 Example: 
 

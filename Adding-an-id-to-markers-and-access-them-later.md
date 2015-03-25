@@ -26,7 +26,7 @@ For instance, here's how to define a function `selectMarker(id)` that adds a bou
           this.serviceObject.setAnimation(google.maps.Animation.BOUNCE);
         }
         else this.serviceObject.setAnimation(null);
-      }
+      });
     }
 
 Usage

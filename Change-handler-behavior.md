@@ -48,7 +48,7 @@ class InfoBoxBuilder extends Gmaps.Google.Builders.Marker # inherit from base bu
     return null unless _.isString @args.infowindow
 
     boxText = document.createElement("div")
-    boxText.setAttribute("class", 'yellow') #to customize
+    boxText.setAttribute('class', 'marker_container') #to customize
     boxText.innerHTML = @args.infowindow
     @infowindow = new InfoBox(@infobox(boxText))
  

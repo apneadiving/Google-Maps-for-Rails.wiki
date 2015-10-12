@@ -12,7 +12,7 @@ Valid json to provide should be like:
 
 ## Default display configuration:
 
-    strokeColor: "#0000",
+    strokeColor: "#000",
     strokeOpacity: 0.8,
     strokeWeight: 2,
     fillColor: "#000",

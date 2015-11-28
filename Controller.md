@@ -38,4 +38,16 @@ Here is an example which speaks for itself:
 
 In the view, one would then access the user object passed in by locals. "TODO: Include example for using the user object in the partial template."
 
+Example to use with user object (no partial template) just this in the controller:
+
+    def home 
+    ....
+    @hash = Gmaps4rails.build_markers(@allrenters) do |user, marker|
+    user_path = view_context.link_to user.username, user_path(user)
+    marker.lat user.latitude
+    marker.lng user.longitude
+    marker.infowindow "<b>#{user_path}</b>"
+    ....
+    end
+
 Note - Make sure you are serving up the width and height parameters as type int rather than string when using custom markers. Otherwise you run into issues with tiling issues in newer versions of the gmaps api  (see: https://github.com/apneadiving/Google-Maps-for-Rails/issues/183).

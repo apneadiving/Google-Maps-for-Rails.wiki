@@ -27,6 +27,12 @@ Here we cannot use `handler.addMarkers(...)` because we need to set an id on eac
 
     Gmaps.store.markers.filter(function(m) { return m.serviceObject.id == id; })[0]
 
+Keep in mind that you are not able to get the latitude/longitude of a marker while it is within a cluster; in that situation, you must first disable clustering, or zoom in enough for the markers to be placed on the map.
+
+This can be done by modifying your handler:
+
+    handler = Gmaps.build('Google', { markers: { clusterer: null } });
+
 ### Real world example
 
 For instance, here's how to define a function `selectMarker(id)` that adds a bouncing animation and pans to a specific marker

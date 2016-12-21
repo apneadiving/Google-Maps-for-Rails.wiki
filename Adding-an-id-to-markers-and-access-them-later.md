@@ -2,7 +2,8 @@
 
 Here we cannot use `handler.addMarkers(...)` because we need to set an id on each of the marker. So we have to iterate over each marker, set the id, and add it to the map.
 
-    markers = ... // Fetch markers
+    markers = ... // Fetch JSON with markers
+    Gmaps.store = {} // Initialize storage
     Gmaps.store.markers = markers.map(function(m) {
       marker = handler.addMarker(m);
       marker.serviceObject.set('id', m.id); // You can add other attributes using set

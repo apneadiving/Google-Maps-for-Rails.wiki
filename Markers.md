@@ -221,6 +221,11 @@ You can pass options this way:
 
     <%= gmaps("markers" => { "data" => @markers, "options" => { "picture" => your_pic, "width" => 22, "length" => 32 } }) %>
 
+### Disable Clusterer Icons
+Simply un-define the default clusterer with:
+
+    handler = Gmaps.build("Google", { markers: { clusterer: undefined  } })
+
 ### Customize Clusterer Images 
 
 You can customize the pics used by the clusterer by setting the `Gmaps.map.customClusterer` js function in your code.

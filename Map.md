@@ -1,0 +1,1 @@
+Bernartice u Trutnova, Bernartice

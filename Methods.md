@@ -1,6 +1,6 @@
 ## Google places for address function
 
-###Processed Results
+### Processed Results
 `Gmaps4rails.places_for_address(address, key, keyword = nil, radius = 7500, lang="en", raw = false)` retrieves an Array of Hash of Google Places records. 
 
 Please note: Since Google Places only works as radius search around given geo coordinates, you have to pass a geocodeable 'address' to this method which gets geocoded first. After that, a Places search with radius 'radius' (given in meters) is perfomed.
@@ -20,11 +20,11 @@ Here is an example:
         #many other results...
        ]
 
-###Raw results from Google
+### Raw results from Google
 
     Gmaps4rails.places_for_address('Queenstown, New Zealand', '<your_api_key>', 'Bungy', 7500, 'en', true)
 
-###Exceptions
+### Exceptions
 It could raise four kinds of exception:
 
 1. GeocodeStatus
@@ -54,7 +54,7 @@ This is the more direct version of Google Places Search. It allows you to search
 
 Returns the same data as the `places_for_address` method does, passing a `nil` value for `keyword` also gives you all Places around the lat/lng.
 
-###Exceptions
+### Exceptions
 It could raise three kinds of exception:
 
 1. PlacesInvalidQuery
@@ -72,7 +72,7 @@ No Http Success for Places call.
 
 ## Geocode function
 
-###Processed Results
+### Processed Results
 `Gmaps4rails.geocode(address)` retrieves an Array of Hash of potential coordinates.
 
 Each hash is made up: `latitude`, `longitude`, `matched_adress` and `bounds` retrieved by Google.
@@ -87,11 +87,11 @@ Here is an example:
         #many other results...
        ]
 
-###Raw results from Google
+### Raw results from Google
 
     Gmaps4rails.geocode(address, true)
 
-###Exceptions
+### Exceptions
 It could raise two kinds of exception:
 
 1. GeocodeStatus

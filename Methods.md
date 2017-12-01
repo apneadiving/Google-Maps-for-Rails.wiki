@@ -47,7 +47,7 @@ No Http Success for Places call.
 
 ## Google places (for lat/lng) function
 
-###Processed Results
+### Processed Results
 `Gmaps4rails.places(lat, lng, key, keyword = nil, radius = 7500, lang="en", raw = false, protocol = 'https')` retrieves an Array of Hash of Google Places records. 
 
 This is the more direct version of Google Places Search. It allows you to search for Places around a given combination of latitude and longitude.
